@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:16 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/mornington-peninsula/
+Set-Cookie: PHPSESSID=0bds19sfef0k5c95he52af6jto; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:16 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=2,cfOrigin;dur=195
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=UgH%2BCtn%2F3JW%2FtpC%2BwaIZHZ9A6CqOOOijc33vSt0TL%2BueFGUsDuT87Yi3%2BvP4%2Fi8%2F8QAKq3tA956xbRVuwTsHB8jNoJa5MdCkxYyoZmEY9j4oJGLeX0iKhQu5PkPLRazMvqtd56yb"}]}
+Cf-Ray: 9f0242260c970717-HKG
+Alt-Svc: h3=":443"; ma=86400

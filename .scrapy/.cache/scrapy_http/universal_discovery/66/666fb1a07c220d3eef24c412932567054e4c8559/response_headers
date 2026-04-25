@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:22:59 GMT
+Location: https://builtin.com/articles/our-sites
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=jh8Om92egrKv4xi9pqNqpnysuymBrG1gxDuASnvBAso-1776842579.2711356-1.0.1.1-FmcIx3UHU1WGFrnYyIB67hk7J7hoV4JuGR1QEjr5SWBglcVMGXCy3kYboKmyBXSuVLMyvn_PkmAyznCGW4cdfDO4HHPqh2F5WusQjtp4QOBoZeGPgDA2YFD3gM7KiW..; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:52:59 GMT
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02e16878d87b84-SIN
+Alt-Svc: h3=":443"; ma=86400

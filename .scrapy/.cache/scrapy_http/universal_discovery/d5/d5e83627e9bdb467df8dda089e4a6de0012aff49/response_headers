@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:23:05 GMT
+Location: https://builtin.comhttps//knowledgebase.builtin.com/s/
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=x40vvMHe0PKxlp4aFFt44BX0KkcQa4tUBCDjizH_JMo-1776842584.9225483-1.0.1.1-YWWpK2SgG86BqMvFsCzT1QeJW4LDbaffej7CKL6MwyGpvUzUA4HETpA2VcuPBqHTjO__eHTlNZPh.jNwkWr9LKdKALA4dDIKkUS8Cr7qmSAeeUh9knag8n6zfRmGh_id; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:05 GMT
+Server-Timing: cfEdge;dur=238,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02e18bc936a9a8-CGY
+Alt-Svc: h3=":443"; ma=86400

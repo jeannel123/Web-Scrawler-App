@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:12 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/golf-getaways/
+Set-Cookie: PHPSESSID=6j8ccb10r5lgkobfc5vr86fhat; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:12 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=152
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uKSer6EgitBI4WjximRpV1uOxvZ3xiKJuw%2B76yzj9ffk1gIAqB1HghmDYIssQv6JNLzxUHD7haV%2Fm94pCf2fWPNo232tindUAF8q8WYzBYmfdRM7Ruwx6tH9BzcvEEiC8Ie%2Bbe8c"}]}
+Cf-Ray: 9f0242104cb4406d-SIN
+Alt-Svc: h3=":443"; ma=86400

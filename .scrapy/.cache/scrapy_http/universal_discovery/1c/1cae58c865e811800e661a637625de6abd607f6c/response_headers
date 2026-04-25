@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:20:38 GMT
+Location: https://builtincharlotte.com/jobs/dev-engineering/javascript
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=0emFgKWui2o3tSddeREMvAQxALJ7pq0d3v5K3GXgEgk-1776842438.8241687-1.0.1.1-pNuDQRXWejutHumH6Br.9uCfA7_AgX__4hIrYjbj_wkEc20e94Et_1xGWSKF.VEoc2Eg2__yvZc0cNZCPAwjtbCx9HqV11e7VvHZoN_Rg3KeFoeKeL97.wvJvDhxor2q; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:50:38 GMT
+Server-Timing: cfEdge;dur=16,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02ddfaaf53a11c-SIN
+Alt-Svc: h3=":443"; ma=86400

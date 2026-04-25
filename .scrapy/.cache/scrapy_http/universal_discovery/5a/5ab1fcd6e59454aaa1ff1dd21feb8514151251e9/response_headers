@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:17 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/coffs-harbour-surrounds/
+Set-Cookie: PHPSESSID=t31ar6q9le5d9j0emg8ef06gl7; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:17 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=160
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GOXjhwe85r0OEv9N3rBtaVKQcTmt7%2B3WNI1iFXYph7snTzmRfJxdAO91TYp0Y9aMwT1jv%2BmHrmY4241OsvBFO7Jm9Q8DYSgu4WG6%2FXdagu4%2BhqQMR1d3KMmxYZ%2FU20wnOHsUYDgz"}]}
+Cf-Ray: 9f02422ea9f4406d-SIN
+Alt-Svc: h3=":443"; ma=86400

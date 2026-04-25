@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:52 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/the-chalet-designer-3-br-retreat-with-pool/
+Set-Cookie: PHPSESSID=jqenpmabqste4nnjp9jcdjctt4; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:52 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=149
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Sz9QKjjTbWDt973fXxT3v8OvPK0fM2L0vw1s9AvVJxiBitjGQytyUPH1DIwol%2F34pUdJKhzLn4%2FEDZoI3%2FP56dmzF%2ByfcpmPMRVZjirioubgBUFuwnzp7HAz0lboixpegYlhDxE7"}]}
+Cf-Ray: 9f0241907bd5406d-SIN
+Alt-Svc: h3=":443"; ma=86400

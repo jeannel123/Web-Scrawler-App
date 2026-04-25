@@ -1,0 +1,24 @@
+Date: Wed, 22 Apr 2026 05:35:00 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Vary: Accept-Encoding
+Set-Cookie: PHPSESSID=2ml2klcof8mipkqmg9gksto71t; path=/
+Expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+Pragma: no-cache
+X-Pingback: https://www.alloggio.com.au/xmlrpc.php
+Link: <https://www.alloggio.com.au/wp-json/>; rel="https://api.w.org/"
+Link: <https://www.alloggio.com.au/wp-json/wp/v2/posts/5590>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://www.alloggio.com.au/?p=5590>; rel=shortlink
+Server-Timing: wp-before-template;dur=62.77
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=409
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=HWLbsyGewFa%2FVCjJbgEzgCJz7qS0dfsCobIAYhvVCyBDwdQZAq4Clyqnujtvgoo9NdGUv5%2FcsjZk6mbSwCYbkbAMF7PRNPecccY5xqeRHZqejs%2BKLScxoV42C35BknOa1g5XfSm4"}]}
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: zstd
+Cf-Ray: 9f0243396e790717-HKG
+Alt-Svc: h3=":443"; ma=86400

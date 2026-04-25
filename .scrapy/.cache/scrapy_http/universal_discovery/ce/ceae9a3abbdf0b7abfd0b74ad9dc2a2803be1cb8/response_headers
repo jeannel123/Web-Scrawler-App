@@ -1,0 +1,13 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:23:04 GMT
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=167,cfOrigin;dur=6
+Location: https://builtin.com/login?destination=%2fnode%2fadd%2fcompany
+Server: cloudflare
+X-Varnish: 277859663
+X-Debug: [req type = ]
+Set-Cookie: __cf_bm=866Dgxei_XYfZFbXod8E_T369Qf1XeOBQTRupk.6.v0-1776842584.7774522-1.0.1.1-nH1ZnX75yHRF1c2XBpGEWyBIj0rsodHNYj8fc7PFY3p22SPPSNu45GVwDmlnc9DrmvednNuM.Yc8vhP7fMzl6OccVn62PXIjYhcF5LJNF2AaRDwyR.OFL9tWHwcku88c; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:04 GMT
+Cf-Cache-Status: DYNAMIC
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Cf-Ray: 9f02e18ad88ac189-SIN
+Alt-Svc: h3=":443"; ma=86400

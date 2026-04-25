@@ -1,0 +1,14 @@
+Content-Length: 1003
+Server: CloudFront
+Date: Wed, 22 Apr 2026 09:55:19 GMT
+Content-Type: text/html
+X-Cache: Error from cloudfront
+Via: 1.1 e5fecfb3f1fe0d1145942b971b0a6540.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: 96WHZzpvmZjm_QJtnfkTIwU7_pI4BldtmPXxHxWp1fcxR_uFgr6FCQ==
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+Vary: Origin

@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:04 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </vite/assets/application-CctzS-5l.css>; rel=preload; as=style; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush
+Etag: W/"0f79948e4238257d95928137ff6c1a70"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=33b1e23f-765d-4f8f-8341-b5e27cb65e5b; path=/; expires=Sat, 22 Apr 2028 05:38:04 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=2c952ec3-9948-466b-82b9-70ba56ad0c7a; path=/; expires=Wed, 22 Apr 2026 09:38:04 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=p%2BDQhRzqlvUszgF%2F4Vv8uiwCn2DmXSioUAAF9WpZZNV60E80AdsYtnHCFxsd3D0nbC%2Baq%2FKYjrkgFv1jpDPlumZrhzHWBQJQYNib0hATcwHpkgFOrYAzqiJac2D6kfnhRH50gZxfWRwBF6pmkGtiXIh1ys5hzkk%2Fq4ApP3pR13Ol%2F1lnpZbm4JvW4mH0bLkMx0N8GPJSvosO3cyr8wZyVDolE0HZh92ClMCez1903leFH01m9GAce1z7OCi20imcF%2BVLASzuhLTBVZBdkCFJQ3mA1%2BZzzLUociMepzH1WWaUlgWKV5uahwpSJg%3D%3D--OyQxTxQ%2BmR5F59Zc--jCK%2BHSoaDxoKiS2fCpJrdg%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:04 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: ad4bfd3a-d029-4681-bd2f-43bd11922fea
+X-Runtime: 0.135640
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 56e3c223dd26e0e46a516999a417acf4.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: tNgCxJSwVIAiqwO_sUIl0fIYYq55Xp-1FVcbzoUySwvmCjzmXHoVvQ==

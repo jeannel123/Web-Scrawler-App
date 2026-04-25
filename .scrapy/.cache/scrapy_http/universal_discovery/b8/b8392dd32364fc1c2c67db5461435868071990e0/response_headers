@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:17 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/sunshine-coast/
+Set-Cookie: PHPSESSID=p6rm805e3gu4d97ud1cb5j9874; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:17 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=165
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=g8r1%2BtJSrJrZPFGPYAPMj6srVW5orCq5dY%2FgD09EGxPQZ8vKPM%2FPGHT7IYXyURW92z6COGCwmCVNThQD5JqE8fmTAC%2FXgHqpzyZktO4mJJU%2Fzw6nO%2BKJ5YwgWgaAm%2B5f28XrsWp%2B"}]}
+Cf-Ray: 9f02422c0f06406d-SIN
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,12 @@
+Date: Wed, 22 Apr 2026 07:21:27 GMT
+Content-Type: text/html; charset=utf-8
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: Accept-Encoding
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=209,cfOrigin;dur=195
+Set-Cookie: __cf_bm=W5ktivNJU8jdkwjMWvYIRLprt6Ix1QappGYmxus.xTQ-1776842487.3060458-1.0.1.1-vmT5Vp1e_KDVZdbmmhhemTmglWQLP_wN5XhGvKJJ_4yVpWzBUYGwGAVoUvTASeNqa7Zrfljdk46hOrfNTcSrniEc8zY6K1j44IIu8yjSoyyfwXadb2xhZZP7ZQEEcHl7; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:51:27 GMT
+Cf-Cache-Status: DYNAMIC
+Content-Encoding: gzip
+Cf-Ray: 9f02df29adb8a9a8-CGY
+Alt-Svc: h3=":443"; ma=86400

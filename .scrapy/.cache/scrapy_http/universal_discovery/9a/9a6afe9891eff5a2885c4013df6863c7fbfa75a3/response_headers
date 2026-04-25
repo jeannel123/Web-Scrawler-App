@@ -1,0 +1,31 @@
+Date: Wed, 22 Apr 2026 07:23:02 GMT
+Content-Type: text/html; charset=UTF-8
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=190,cfOrigin;dur=6
+Server: cloudflare
+X-Powered-By: PHP/8.2.12
+X-Drupal-Dynamic-Cache: MISS
+Content-Language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 10 (https://www.drupal.org)
+X-Commerce-Core: 2
+Link: <//cdn.builtin.com>; rel=preconnect; crossorigin
+Surrogate-Control: no-store, content="BigPipe/1.0"
+Vary: Origin,Accept-Encoding
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Varnish: 277859659 275837464
+Age: 200171
+Via: 1.1 varnish (Varnish/7.0)
+X-Varnish-Cache: HIT
+X-Varnish-Cache-Hits: 550
+X-Debug: X-DEBUG: [client = ][req_type = page]
+X-Debugcp: 
+X-Debugcn: 
+Cache-Control: max-age=0, must-revalidate, no-cache, private
+Set-Cookie: __cf_bm=s62SJanRCeuaSphlVw8BexselH4hAB7mVmImYS_F1eo-1776842582.065323-1.0.1.1-TgXTCflbjhRkHYGbIBaev7uqm_dMmE6kRkolSGAairzn1Ctn73yziEhQkzhX2vdxzxphJwa7eeOK59zpgU2Up3q5f16d5qoPelawvReGeMlRM.xbMzAaY2tDsSsl1aSs; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:02 GMT
+Cf-Cache-Status: DYNAMIC
+Content-Encoding: gzip
+Cf-Ray: 9f02e179eeb7a9a8-CGY
+Alt-Svc: h3=":443"; ma=86400

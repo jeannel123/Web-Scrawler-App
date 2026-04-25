@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:06 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </assets/application-16ce5d7cfa91eee13c0d993eae2bf4ee67a58264a273cf4eedd8b18f35ac37a6.css>; rel=preload; as=style; nopush,</assets/application-c69b1829fb233b5e99095da043c2df73b43faebff67b8f49b0eb949b36d7312b.js>; rel=preload; as=script; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush
+Etag: W/"52e04fc09f0574c82be0e3b5c1b0d1db"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=32934628-7531-47ca-bc82-f40042e00bd2; path=/; expires=Sat, 22 Apr 2028 05:38:06 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=1b792bc7-176e-4ce2-a8e2-1bf74fe3fda7; path=/; expires=Wed, 22 Apr 2026 09:38:06 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=ks6BBYAY4wB%2BFqZtJ%2BYf5KGlpLCsw7EIvcYRheTWZSqnz0c%2B5bRF8m%2FLp5TGwP3gy7%2Fpp3taeaUsRLjurXL1ZOEmiSQGJt6fZk4a4Bc5F1J7qLFOzLEGndpSbUNBUwALJ6c9Y6FGgjFvqPiEerD3m5hiB1ejXyypBWEU4Q1YFMaRPw7acdqNxb8NjKeFHaotSY30rp787tMXMw26EKSEvPuN3BJ9cpAk3bydC9YU61e2yaBfC%2FradzhPZ5sQSNd7NUmQs%2FP0P4XmrSyQIQTOLSXOvIvK6CqqBhdQgvbHvAWtEVzJBnhDvITVcg%3D%3D--TakX84Zi0t1re4Ds--GQvVtmmEcB2wwLVMjguTEA%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:06 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: ae5e2d41-868e-4842-906f-1e8148e3c1da
+X-Runtime: 0.013261
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 1670629281807e650f12f11294cffdf6.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: doQh-KeunFOJ5-rjdA6B9bz1tIGUhXW931re4XHQSSM6PdkjNa5Zzg==

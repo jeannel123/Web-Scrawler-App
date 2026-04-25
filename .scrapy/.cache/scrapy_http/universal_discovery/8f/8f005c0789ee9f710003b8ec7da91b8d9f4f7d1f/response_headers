@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:54 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinationshttps:/www.alloggio.com.au/destinations/caves-beach/caves-beach/
+Set-Cookie: PHPSESSID=t0jr09p3191ndtqri3qgmd62na; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:54 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=150
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2vPA8iOUpEZU0XbdXMCCtk9hCL7jjgw%2ByRFssFPg5J3IHSQ2suMVxCkRVtGm4kxLLbF1slXgTPCx1hoWhpI2tENWPCxicH2h51QMr8Q1l0dpbxdSDRnMVoc5fPUtL%2Fq%2B2UBIZG0G"}]}
+Cf-Ray: 9f0241a159fe406d-SIN
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:50 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/pine-mountain-luxury-rural-estate-with-pool/
+Set-Cookie: PHPSESSID=pqqm57usjf8q13o706iehmr7ep; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:50 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=154
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=B9WSFWdAJylRMF%2BOpfWCfu8UBzcPqpUuNuMMUQbLrMAHWaZ04Iq%2FIPE3juQ7%2B5I2bpGqa6RW9l1rGnddsS7ioM%2Bhr%2FEkqOOyNwdVF2HXzxdpuRwEHS%2F2xxb8YvEHdmfyz3kvi9Gs"}]}
+Cf-Ray: 9f024184c8a9406d-SIN
+Alt-Svc: h3=":443"; ma=86400

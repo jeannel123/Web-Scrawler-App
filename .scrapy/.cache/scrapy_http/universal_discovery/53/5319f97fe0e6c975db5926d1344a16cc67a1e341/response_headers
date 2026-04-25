@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:12 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/winery-weekends/
+Set-Cookie: PHPSESSID=6h6hkiftmh3c46ui79d185j7qb; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:12 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=153
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IreiPD%2F21mjv0x5yvfQlzcJOpEq%2BwBvQ%2F3bOPk168jtfxhof8pMaSM3kOM8hNKLFt3ThmSj0w3jfY32fYhkuZY7a1jhX7WNBmfWPZAHkjLm8YtTz1qsPygZGaqSsrNB%2BY7UJjhwF"}]}
+Cf-Ray: 9f02420e8b03406d-SIN
+Alt-Svc: h3=":443"; ma=86400

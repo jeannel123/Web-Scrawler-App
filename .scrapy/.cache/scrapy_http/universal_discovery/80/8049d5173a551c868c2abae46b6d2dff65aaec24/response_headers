@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:22:49 GMT
+Location: https://builtin.com/premium/membership
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=K2OVUZ1IX94c9kcz93Bmd9PC_hAbywQyiqe43a9jLvs-1776842569.514385-1.0.1.1-ka9g9pqao1ltd8eCB1geCU52iuo2sxL0cRgi4ghHeDDCvBnHfyaEvy1auXbbKuy.PJKmoC0n0SVvdCMn3MeT.exwA6tqnRMccs5DXqCVn84i7TekyFNgihSe5akUeR.l; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:52:49 GMT
+Server-Timing: cfEdge;dur=179,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02e12b7bb47b84-SIN
+Alt-Svc: h3=":443"; ma=86400

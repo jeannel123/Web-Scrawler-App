@@ -1,0 +1,23 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:10 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Location: https://aeroleads.com/users/sign_in
+Cache-Control: no-cache
+Set-Cookie: ahoy_visitor=e6439b4a-65b1-4784-b541-21ccd3e49f1c; path=/; expires=Sat, 22 Apr 2028 05:38:10 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=08a3bf3d-06b1-4c13-8a38-23fd3a77ada2; path=/; expires=Wed, 22 Apr 2026 09:38:10 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=ywouY6m74MiobhJOU0KiGIP1dTTmnkirhH2Fx82UhWDMXrgUdwpjlUs5fF0ouqe8gWA3AyohGKOd%2F4kqOUqsxEQ6kKDoRdhN38BFo%2BegCer9fqWIb8SE%2FoJsA%2F2zmnFTd4fftIO6BEuIuTG4ilBlFrIxNwJ9YmyNadQ%2FdHytBgrCS3z3Z6nL4iSe790Wj3FfSJQrunOnxs%2BM%2FpuVW1Xc3UYijsw7U97Jx1hnbPkrpxdXM%2FEIqG3a0ys51VdGbZLrpBy2iG0MyQpDQ4O3J581z17Pev5cOiGQQkQ4lpTr%2FeV3Csyvuwaj65jBhvsWE90%2BgNMlJ4eELQ%2FWpEFW08pI4J6kqWrKEIMg2esTAtMXFC3VGwZCLe%2F9LFUe1Hn2tgNQqzzZ9Rtf6cwyh2NpK%2Flke68Slo28T47u0RcV9T0ZRG25hP7RKK2vS4UUvKw4C1DNCa%2BRueORdlaq65tz0uNp3hmee3M6VYRcvFufdneEt%2Fvrw5SLkoxJuM8s2IZb%2BfQ%3D--DnfN%2FX6U5bgWQfUA--mi8FZcPBpPMYAKV8AcEyCw%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:10 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: 8510af04-9f1c-4d81-8f51-c702522add5d
+X-Runtime: 0.018479
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 30b0ca44f1f0faaf5ba749514cafa730.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: v5xZmk2idcJjv6UHbCxRHJN1YbJCMQynoG5-HsN3uDVsJny5Bk0G3Q==

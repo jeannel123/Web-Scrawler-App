@@ -1,0 +1,18 @@
+Server: nginx
+Date: Wed, 22 Apr 2026 09:54:01 GMT
+Location: https://www.booking.com/
+Nel: {"report_to":"default","max_age":604800,"failure_fraction":0.1}
+Report-To: {"group":"default","endpoints":[{"url":"https://nellie.booking.com/report"}],"max_age":604800}
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Content-Security-Policy-Report-Only: frame-ancestors 'none'; report-uri https://nellie.booking.com/csp-report-uri?type=report&tag=112&pid=5a6c459c141c04a8&e=UmFuZG9tSVYkc2RlIyh9YdPFJGDFjZSqK4Z-4dNTMVuezFNN-jG04qPYonZWbg2lz7UTO5ohriE
+X-Terms-Of-Service: https://www.booking.com/content/terms.html
+X-Xss-Protection: 1; mode=block
+Set-Cookie: bkng_sso_auth=CAIQi4nT0gIaZj1XCA318DcyUP8sFVW/WfIF1yUfNInHbWgxabpX8gF8PDDLccxE1bmPysPoF8gDg/dOeqLT5YBtTRVEUh7EzCna0Lu2pw0qAxrqH81EtAVRYXr2Ci6DksTA60RzP6zrJ4YoayaQdQ==; Domain=.booking.com; Path=/; Expires=Fri, 21 Apr 2028 09:54:00 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: pcm_consent=analytical%3Dtrue%26countryCode%3DPH%26consentId%3D2bb2d993-75c0-42f7-8aab-a10cb9036b22%26consentedAt%3D2026-04-22T09%3A54%3A00.594Z%26expiresAt%3D2026-10-19T09%3A54%3A00.594Z%26implicit%3Dtrue%26marketing%3Dtrue%26regionCode%3D06%26regulation%3Dnone%26legacyRegulation%3Dnone; Domain=.booking.com; Path=/; Expires=Thu, 22 Apr 2027 09:54:00 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: bkng=11AAAAAAAAAAAkc2RlIyh9Yaa29%2F3xUOLbOfT1zIxv%2BhTReqO%2BLlNu2jJZNym9kjVvFQ%2BlzSCMF5u4DU0r%2BLEoe%2FtVmKARKm99cyAIPFz5zrfg8dsuNBqkbn1K8nC0TB4R5GngbUt9pMLgF%2FuXz3zKStCNfxyO4x%2F8QXzeID%2Fj%2Bvl5L0YDt4LMhzLPwVMkrBv%2BQfF7%2BVfm%2FlbGAzQVVjiHSg%3D%3D; expires=Mon, 21 Apr 2031 09:54:00 GMT; domain=.booking.com; path=/; Secure; HttpOnly; SameSite=None
+X-Cache: Miss from cloudfront
+Via: 1.1 10c114e192c5966838f3c24aa103a354.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL52-P4
+X-Amz-Cf-Id: 8Ltoei_ncnDUkVzQ0PMtru9rH0pg6R0TTDd6HVw1xa-z4zJdZo3n4Q==
+Accept-Ch: ECT
+Server-Timing: cdn-upstream-layer;desc="REC",cdn-upstream-dns;dur=0,cdn-upstream-connect;dur=756,cdn-upstream-fbl;dur=1018,cdn-cache-miss,cdn-pop;desc="MNL52-P4",cdn-rid;desc="8Ltoei_ncnDUkVzQ0PMtru9rH0pg6R0TTDd6HVw1xa-z4zJdZo3n4Q==",cdn-downstream-fbl;dur=1082

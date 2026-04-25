@@ -1,0 +1,19 @@
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+Date: Wed, 22 Apr 2026 05:51:37 GMT
+Vary: Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+Location: https://go.crisp.chat/chat/embed/?website_id=3cbe9701-e380-4845-92f6-b9f1125fb6b4
+Cache-Control: no-cache
+X-Request-Id: e218f129-6d88-4ed2-9ed5-d77bef082511
+X-Runtime: 0.001240
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Cache: Miss from cloudfront
+Via: 1.1 de90b60b57caf531f6185b3409a33852.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: CMOo9UTTrPAZlmHxG5zXNA1yWAif-WegYqJhMnU9PgAqOk4n-jlUjA==
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff

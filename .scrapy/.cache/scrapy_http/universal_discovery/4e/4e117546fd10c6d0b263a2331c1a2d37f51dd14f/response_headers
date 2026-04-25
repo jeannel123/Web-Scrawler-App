@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:14 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/luxury/
+Set-Cookie: PHPSESSID=sq7c7vadn2f9bf54tiogvu39en; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:14 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=2,cfOrigin;dur=199
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yK587HwWEo2p2DM4ohhL%2FQ9orp2hEllzuRiqZ48jkbKjaQJq%2BuwNQypkyOzs0quJZjuDBQ6UERDEaAmZfjFDerSdyWf3fCyQEQ0Q%2FBjInKHXv6iP%2BQJQxudBy%2Fa37fGuTl1l3cm8"}]}
+Cf-Ray: 9f024218de4a0717-HKG
+Alt-Svc: h3=":443"; ma=86400

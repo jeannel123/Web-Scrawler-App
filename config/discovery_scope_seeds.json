@@ -1,0 +1,30 @@
+{
+  "*": {
+    "*": [
+      "www.clutch.co",
+      "themanifest.com",
+      "www.goodfirms.co"
+    ]
+  },
+  "United States": {
+    "*": [
+      "www.clutch.co",
+      "themanifest.com",
+      "www.goodfirms.co"
+    ]
+  },
+  "United Kingdom": {
+    "*": [
+      "www.clutch.co",
+      "themanifest.com",
+      "www.goodfirms.co"
+    ]
+  },
+  "Australia": {
+    "*": [
+      "www.clutch.co",
+      "themanifest.com",
+      "www.goodfirms.co"
+    ]
+  }
+}

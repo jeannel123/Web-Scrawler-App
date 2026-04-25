@@ -1,0 +1,14 @@
+Content-Length: 1996
+Server: CloudFront
+Date: Wed, 22 Apr 2026 05:35:06 GMT
+X-Amzn-Waf-Action: challenge
+Cache-Control: no-store, max-age=0
+Content-Type: text/html; charset=UTF-8
+Access-Control-Allow-Origin: *
+Access-Control-Max-Age: 86400
+Access-Control-Allow-Methods: OPTIONS,GET,POST
+Access-Control-Expose-Headers: x-amzn-waf-action
+X-Cache: Error from cloudfront
+Via: 1.1 290fb8f232fd7e8c27a6da64d8252058.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: 1_HwqA3DyLTQ0wxAvFjyBu9xEXge1xc-AuTkBQDPboqD8wLiTK08ZA==

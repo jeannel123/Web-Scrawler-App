@@ -1,0 +1,17 @@
+Date: Wed, 22 Apr 2026 05:34:04 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Expires: Wed, 22 Apr 2026 06:34:04 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: redirection
+Location: /curated-stays/
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=188
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c9F7uykUJVLM69GYzJQpLYgpcoHGCDB212r1rkC7LaQaLuGlu1fI888CsJgW18LiKG3oz0ib5Oss8QTZBhdcOrsS7tSGpGbInO9K8iush6vKbAWD5%2BlyoQz0PL0b%2FI%2FVBU7jXaSl"}]}
+Cf-Ray: 9f0241dfcb52406d-SIN
+Alt-Svc: h3=":443"; ma=86400

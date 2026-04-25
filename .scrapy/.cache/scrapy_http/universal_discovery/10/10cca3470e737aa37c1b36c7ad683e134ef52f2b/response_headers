@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:15 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/queenstown/
+Set-Cookie: PHPSESSID=254k59gcanjnrg96k7vmfli9tu; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:15 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=2,cfOrigin;dur=193
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KFWKRXUZ4BoWvLHC801NU9rSe6afvA5q4RB68daWNAPCvr1ze47eCG5X2f67hnkoJqfABOj3q6msiOn0ZPzAu52RVBC7xGCvhG%2FAXp8tIR5YsVtNU%2F6Db3DEhKC2obrAsOnATnTx"}]}
+Cf-Ray: 9f024222bcac0717-HKG
+Alt-Svc: h3=":443"; ma=86400

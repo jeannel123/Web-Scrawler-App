@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:13 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/family-friendly/
+Set-Cookie: PHPSESSID=82ateanf1v819j7a3dii9dql1q; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:13 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=167
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ap0LQ5d%2Fo%2BoB5%2Fw5%2F3EnHA0Js0%2FGq%2BfON7uOkEKCoJH5BMXsyUhMLipbhCFb2sohzrORNucN%2BlCAWkaYQ4Ei0uo7F5MJKInhuxeU5Rzu91ncs8e4c3T%2FNhAhK6WIu6j7xMpVaN0V"}]}
+Cf-Ray: 9f024217bc97406d-SIN
+Alt-Svc: h3=":443"; ma=86400

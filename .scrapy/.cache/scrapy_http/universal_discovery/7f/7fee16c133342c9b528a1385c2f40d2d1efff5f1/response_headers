@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:28 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/port-stephens/
+Set-Cookie: PHPSESSID=9335r9e3q5361b0ms4hjp0q5ac; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:28 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=150
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0gcR7cjHCl7v8PKmGLeJWfzJqTxBzwE3h5V4YueFZZXU5Pbca5kYc77sOK7sYU%2FGs36yeJlg1ewq0cJimym5QfhT%2BEog1GslZwgyBpTB%2F7c26yz1QNaqK6y4DHBF3tXBJJHSis2j"}]}
+Cf-Ray: 9f0242740edb406d-SIN
+Alt-Svc: h3=":443"; ma=86400

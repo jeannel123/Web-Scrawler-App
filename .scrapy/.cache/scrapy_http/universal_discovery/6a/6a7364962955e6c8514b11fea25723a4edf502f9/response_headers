@@ -1,0 +1,29 @@
+Date: Wed, 22 Apr 2026 07:23:02 GMT
+Content-Type: text/html; charset=utf-8
+Location: https://builtin.com/user/login
+Server: cloudflare
+X-Powered-By: PHP/8.2.12
+Content-Language: en
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+X-Generator: Drupal 10 (https://www.drupal.org)
+X-Commerce-Core: 2
+Vary: Origin
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+X-Varnish: 275964966 278689813
+Age: 176890
+Via: 1.1 varnish (Varnish/7.0)
+X-Varnish-Cache: HIT
+X-Varnish-Cache-Hits: 275
+X-Debug: X-DEBUG: [client = ][req_type = page]
+X-Debugcp: 
+X-Debugcn: 
+Cache-Control: max-age=0, must-revalidate, no-cache, private
+Cf-Cache-Status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=15,cfOrigin;dur=659
+Set-Cookie: SSESSf025deca824d22a83ac4c6063e902164=BYf%2CuXDQjt1JYiKPJKE7goeNmEn%2CBN%2CiVQfgeGfezDB-YI5z; expires=Tue, 20 Apr 2027 06:14:51 GMT; Max-Age=31536000; path=/; domain=.builtin.com; secure; HttpOnly
+Set-Cookie: __cf_bm=qfnvuALyZK_AQWKyXpazD.eJI6GKiyaugmWaX3bWkho-1776842581.5392272-1.0.1.1-ou3829o3T7Z3HVwtVGFusif0ClFoBtXZfGFnTrl9Mf0WcutCnhTy6lNr.EOqMw7Ba5uDOuK_aM4A6OWnqKWhdSZ5frYCxbWcdevEVBYvernzJGtpvf5IR992a8WdjPbr; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:02 GMT
+Cf-Ray: 9f02e1769881c189-SIN
+Alt-Svc: h3=":443"; ma=86400

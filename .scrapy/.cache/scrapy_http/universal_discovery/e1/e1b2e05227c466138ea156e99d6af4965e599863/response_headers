@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:04 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </vite/assets/application-CctzS-5l.css>; rel=preload; as=style; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush
+Etag: W/"2486bdb49c21190ae387e18ea7d7f69f"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=7311927d-eaf6-4cee-8a92-f719312e371c; path=/; expires=Sat, 22 Apr 2028 05:38:04 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=c9562d66-8018-47cd-9a7c-0e3e1f29670b; path=/; expires=Wed, 22 Apr 2026 09:38:04 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=ImYAa20BLUH8%2FoqoaPPs%2F24LvkwfNGl81QnGq4EPocoRtV3e%2FP49%2BQjOr9EBfmawfxcrr9%2BPXjkiWYsOR6sV5wCoJt7HMbkN%2FU75%2BkW42L9in6d8YI2nFlonQMa4pVdzDIc0FYIP%2FcHB8YEJ6Vr4hCEMkfcOThBaTH7x2EQSXnEJlJ8UJxl1QfKI4f52WalmQU2fnKmQkyxmygSzdpAljW5KghplCjKqtiaRtO2Nn0ao6E%2BZ8gEQ2tExR3gnjG2PVi6F24qSOvdEx%2FCACrF7a9Hpw4Zwmp7zC1IF%2F57UaR1dhIS7sSNFsy%2Fv8B59%2BWhI183sI%2BzKxVlNDpRUrRycRaNUNyIX3ubKWy8eVUrJzJMtD2U98OT79CuzfcAw3vngZziWoF7La20u9JTbx4Rs%2B%2FnFSxJoS5dUHAfMmuu%2FELkYY7b6i5nOkvEb0WjIyLtBhWDmTG2rBb7Fhlx7Zkp0wzvJ3BFbghcG7u8Tezl0ij0UxqvfnH9CTBebaqtehXnQjKCF--lAkQ3ihIzi5I6z0a--IO8%2BJmMwUmAGQEZV5bTnOw%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:04 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: ce8dcf3f-e664-4f26-99bc-f053b1f5f256
+X-Runtime: 0.018250
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 f2872f22600e2d63c100da071675506a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: GmHFUvhx5MUj2OkG1pXXMFnWRwUohxKBd9jYo3OMJa8hQLMMzT5nhw==

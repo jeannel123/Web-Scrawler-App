@@ -1,0 +1,31 @@
+Date: Wed, 22 Apr 2026 07:23:00 GMT
+Content-Type: text/html; charset=UTF-8
+Cf-Ray: 9f02e1705ccca9a8-CGY
+Cf-Cache-Status: EXPIRED
+Cache-Control: private, max-age=86400, must-revalidate
+Content-Language: en
+Expires: Sun, 19 Nov 1978 05:00:00 GMT
+Last-Modified: Wed, 22 Apr 2026 07:23:00 GMT
+Link: <//cdn.builtin.com>; rel=preconnect; crossorigin
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: Origin,Accept-Encoding
+Via: 1.1 varnish (Varnish/7.0)
+Surrogate-Control: no-store, content="BigPipe/1.0"
+X-Commerce-Core: 2
+X-Content-Type-Options: nosniff
+X-Debug: X-DEBUG: [client = ][req_type = page]
+X-Debugcn: 
+X-Debugcp: 
+X-Drupal-Dynamic-Cache: HIT
+X-Frame-Options: SAMEORIGIN
+X-Generator: Drupal 10 (https://www.drupal.org)
+X-Powered-By: PHP/8.2.12
+X-Varnish: 277859657 279736883
+X-Varnish-Cache: HIT
+X-Varnish-Cache-Hits: 103
+Set-Cookie: __cf_bm=8fT4z.8qT6RM54T.plPATDspleZkKox0Kf9WFeaP_c0-1776842580.5393379-1.0.1.1-imF0x6VXgQbPEExvpyuwPd1H1bpfkJSbjLciy0PRo.3hqBawjf1LQDQzot5twpobZvnojk.xYf9tDW9y6OAb5eWNb_w2RDU1ivV5eqmP5354vmSBxNH1r.hAXTnF_Cec; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:00 GMT
+Server-Timing: cfCacheStatus;desc="EXPIRED"
+Server-Timing: cfEdge;dur=75,cfOrigin;dur=0,cfWorker;dur=275
+Content-Encoding: gzip
+Alt-Svc: h3=":443"; ma=86400

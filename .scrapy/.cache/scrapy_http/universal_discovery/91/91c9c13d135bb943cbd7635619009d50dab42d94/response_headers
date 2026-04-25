@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:25 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/mollymook-surrounds/
+Set-Cookie: PHPSESSID=8u6cgvdsusnl9rr17phpv0o5tu; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:25 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=188
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cOBD1zfyC7XrgGI5DT8CkTS%2FSAl84dHMEAOG0wpgu3WE%2Fvcr7fBaY5tgbc9m9uqCxsOkV2LA18HWrOq%2B0qHbaQ9CARf7ib7r9eSvJBsVlS6Ygfu%2F8hMnfgNFsfg3Cw%2FDzSCnzFLU"}]}
+Cf-Ray: 9f0242615fa30717-HKG
+Alt-Svc: h3=":443"; ma=86400

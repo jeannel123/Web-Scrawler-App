@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:23:03 GMT
+Location: https://builtin.com/articles/browse-jobs
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=p4D_bG3F3KV8rgfWue.Prmn1pulKgJVLZ4uqPCPb6eg-1776842583.0940897-1.0.1.1-DUJXIapKkdRNKKXM6GmDBYgLfiTNdFtJfoF0Umb6xKVQwAtc7Lcx2bplk77WbnGS8P4z5dRkN5iRKwF7IqZ4.nl8KTiD2mQndCkhxEAiGiWrZDOGTW0S.9xSJ.GDdppP; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:03 GMT
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02e1805fc47b84-SIN
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:51:33 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </vite/assets/application-CctzS-5l.css>; rel=preload; as=style; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush
+Etag: W/"64fdc304927591549bba902f1b13632c"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=1424f130-489e-4b4e-b229-06f678094aed; path=/; expires=Sat, 22 Apr 2028 05:51:33 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=a12a32d8-2a06-48af-a279-01c083bc09a6; path=/; expires=Wed, 22 Apr 2026 09:51:33 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=EzVyIAlHAadNmhYPuOUowRXqN9g9VCRtYmPqhEISaH4%2B0FFfGzl0L%2BHjGHnPXGJrFC%2FvL1coHoT5xV5K2QMNZpWENpPD8IyO5dMrMT%2FMymCVfwMTS5o8CpTzNSUiSd9b1Zsn8Lh9pHRJIo6RR1MEBA%2FlDxhCEWzAGGmJstiuV3u%2FcnBG01ps%2BP5aBV1cYkp0umkrJ8WufSkEN5AnaHfHDVnKrdTTfsFdTYMK2tOcjXzQtb7ozjxBVSxUAkhBKqYYr9CBNWAHwyVxbPx9mxef1trHWODcRLO%2B1eIleKhCEjRqrbwtPg1AVW7luBi7SER95QGa3ZXjkBuO5lYWZpsSOFYUAJwa8F9h1hAK4AnAnVebCiHfSWtZyFdgwGgOciTd771Zcih62c%2Fg4tSJOk6OvSvtGUIWfCcKxgO94eiqoOt3BlB8n7ZzulU0CA2aq7GKnWvopggNBRb06b8zFiKNg07mOO7m0sq9xtVR0VG4cR5nMG6A0XLbW4INDDwYCleYrqp3oX%2FzM%2FJFpomZj1Kaz5eejAiw0T8XdfweQiXEmw%3D%3D--F9QgqvwMpy%2BApdbr--cHudUbLerQ9b%2FapfCkOpZQ%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:51:33 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: 82dcbb20-7806-485c-8555-06904f29f17c
+X-Runtime: 0.017644
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 3c4be53177aad9474582bad13624ef7a.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: LZMTeRw34KTF0qIejdUYx6lR8osPo7HktNdrECojL-OhoenPMc9abQ==

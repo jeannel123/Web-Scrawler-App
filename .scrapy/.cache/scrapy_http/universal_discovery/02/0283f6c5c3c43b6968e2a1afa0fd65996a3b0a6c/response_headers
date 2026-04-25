@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:16 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/magnetic-island/
+Set-Cookie: PHPSESSID=r5ggsiv4eoj4qsb3c7vmr7j1k9; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:16 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=153
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Wq0FvoxMxUyvRaVy9E50vOvY1tMROC27MmNWy%2FGGLblitkzUkt2NbLnBXK25jvaVwqET9%2B%2B9IH09Vc%2FG7Qyk0ttmOUAJiSypm5akZGJ3dvKOMh8EyqqGfuwn2lG1wT6PwwMudZZr"}]}
+Cf-Ray: 9f0242284bc0406d-SIN
+Alt-Svc: h3=":443"; ma=86400

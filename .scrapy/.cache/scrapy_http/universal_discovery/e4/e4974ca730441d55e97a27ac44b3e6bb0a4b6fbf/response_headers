@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 09:54:25 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </assets/application-16ce5d7cfa91eee13c0d993eae2bf4ee67a58264a273cf4eedd8b18f35ac37a6.css>; rel=preload; as=style; nopush,</assets/application-c69b1829fb233b5e99095da043c2df73b43faebff67b8f49b0eb949b36d7312b.js>; rel=preload; as=script; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush
+Etag: W/"c2950dca4317044b38539f2fa31442dd"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=7f0b5cc8-f515-4837-bae8-862ca6515626; path=/; expires=Sat, 22 Apr 2028 09:54:25 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=aed40c68-6900-4ec0-966d-fc0cd8e6160a; path=/; expires=Wed, 22 Apr 2026 13:54:25 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=l5RNTLThVzEprnfzZTCqJVYicLfMG6RUeewMzurmR17r1ZYEkRxhwLo6sxIL5d2TiXCSuSbohXBvbB%2BtMvuiW10F3CVCX8WGupfcMjZvEVOHpLj6O3XIbKEHleEMI4IJqrZfBIbIlLtZ29tSP7dDh3nGamFooNrfNJ9%2Bb5%2FF9bdc19oYCISRBC3eRfK%2F8lWyDjV2FuXbfIm%2Bh3XnqKO%2Bq87AP6HodArv8ZX7N0%2FSGVlsXonfjadINtN%2FNxynTfJX0s1kFo9%2FLeuVEfDOGboDmA%2FK2hxoqqsagFnQ70QqiU0qXgRGb50VwmVlXw%3D%3D--NGqU8dqjae%2FLhuj6--QcyQb%2BpRRs%2B4yNWT4a2tOQ%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 09:54:25 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: fbf58d1d-c25e-40f4-a4b5-43a65abb3a4b
+X-Runtime: 0.034686
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 3eafd911617df6700f1357b2dcc7380c.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: WQxWoSMVMmYila-8vvDIcgYZXbYM1n3wEPqbCIRI1R6-w12-XZ5WdQ==

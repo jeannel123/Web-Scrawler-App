@@ -1,0 +1,12 @@
+Age: 981622
+Cache-Control: public, max-age=0, must-revalidate
+Content-Encoding: gzip
+Content-Type: text/html; charset=utf-8
+Date: Fri, 10 Apr 2026 21:11:33 GMT
+Etag: W/"cphxj3z97b2hva"
+Server: Vercel
+Strict-Transport-Security: max-age=63072000
+X-Matched-Path: /posts/[slug]
+X-Powered-By: Next.js
+X-Vercel-Cache: HIT
+X-Vercel-Id: sin1::iad1::mk62t-1776837115661-99133e8119ca

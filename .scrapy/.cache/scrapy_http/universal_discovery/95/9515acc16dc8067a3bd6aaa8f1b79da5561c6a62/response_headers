@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:52 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/alkira-boutique-cottage-walk-to-clarkes-beach/
+Set-Cookie: PHPSESSID=5gi7oqc7n52aoffqc4g32gp9qc; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:52 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=188
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=w3dubGQxLrM6BTJ%2F5QfS8viCbE5%2FyovY4Qn9nyIdP0Vwvv%2FHLpwjcs1xBYEfPV4kbsCtrZIIwajujHFqrOTlLjogk8Vh%2FdX4x8gas5SAPsYhahnyacppl6AS2sr5dd3Oph99tHWb"}]}
+Cf-Ray: 9f0241928db885c1-HKG
+Alt-Svc: h3=":443"; ma=86400

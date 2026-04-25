@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:16 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/melbourne-surrounds/
+Set-Cookie: PHPSESSID=ajnf3e2dtuer790cqorif12cpb; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:16 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=149
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=2hxUcg7gW06TTiGFbrQqfTKQ88LKwp4LS8GmpqdDKAVNTctAL8BKTnsFXVAO2M7Wf%2FITtojcfOGYFtNpQh76xiwAHFLar%2FXQBdr8Fl1AiBh4Ruepn0C9SsIPOwuD2K%2BgQUX6t4%2Fo"}]}
+Cf-Ray: 9f0242255917406d-SIN
+Alt-Svc: h3=":443"; ma=86400

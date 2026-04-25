@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:23:04 GMT
+Location: https://builtin.com/editorial-standards
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=pdUn9Jt2rejI8sGgGGRULW.sBYGxl8y4fGNpA_eFS9Y-1776842584.0158012-1.0.1.1-uPQnv3LbSsRaUxxq3gfQtqgOtuUhi9W2ZwiOy7U6J6m0vgI0.yaMbKgJ4W5WFh33g5N_3ANOOtZJO.14gXoVK.ZehyitDyZlfhfEp18lihptviR8i2y7lDsAK6O.64bE; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:04 GMT
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02e186193dc189-SIN
+Alt-Svc: h3=":443"; ma=86400

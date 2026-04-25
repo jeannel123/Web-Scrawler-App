@@ -1,0 +1,26 @@
+Content-Type: text/html;charset=utf-8
+Server: Apache
+X-Dispatcher: dispatcher2apsoutheast2-28594800
+X-Vhost: publish
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Last-Modified: Tue, 21 Apr 2026 00:48:21 GMT
+Etag: W/"5906c-64fedc5a09819-gzip"
+Accept-Ranges: bytes
+X-Frame-Options: SAMEORIGIN
+X-Akamai-Transformed: 9 39538 0 pmb=mNONE,1mRUM,2
+Content-Encoding: gzip
+Date: Wed, 22 Apr 2026 05:34:08 GMT
+Vary: Accept-Encoding
+Set-Cookie: ak_geoLoc=PH; path=/
+Set-Cookie: AKA_A2=A; expires=Wed, 22-Apr-2026 06:34:08 GMT; path=/; domain=australia.com; secure; HttpOnly
+Server-Timing: cdn-cache; desc=HIT
+Server-Timing: edge; dur=134
+Server-Timing: origin; dur=0
+Server-Timing: ak_p; desc="1776836048374_388086187_3976561435_13440_11015_69_0_-";dur=1
+X-Akam-Sw-Version: 0.5.0
+Link: <https://www.australia.com/etc.clientlibs/commonv2/clientlibs/resources/fonts/Mackinac/Medium/P22Mackinac-Medium.woff2>;rel="preload";as="font";type="font/woff2";crossorigin,<https://www.australia.com/etc.clientlibs/commonv2/clientlibs/resources/fonts/Haffer/Regular/Haffer-Regular.woff2>;rel="preload";as="font";type="font/woff2";crossorigin,<https://www.australia.com/etc.clientlibs/commonv2/clientlibs/resources/fonts/Haffer/Bold/Haffer-Bold.woff2>;rel="preload";as="font";type="font/woff2";crossorigin,<https://www.australia.com/etc.clientlibs/commonv2/clientlibs/resources/fonts/fontawesome-webfont.woff2?v=4.7.0>;rel="preload";as="font";type="font/woff2";crossorigin
+Link: <https://assets.adobedtm.com>;rel="preconnect",<https://cdn.jsdelivr.net>;rel="preconnect",<https://rum.hlx.page>;rel="preconnect",<https://www.googleadservices.com>;rel="preconnect"
+User-Country: PH
+Strict-Transport-Security: max-age=63072000 ; includeSubDomains ; preload
+Content-Security-Policy: script-src 'self' 'unsafe-eval' 'unsafe-inline' assets.adobedtm.com rum.hlx.page analytics.google.com www.googletagmanager.com *.googleadservices.com www.google-analytics.com www.google.com www.gstatic.com www.recaptcha.net *.mapbox.com *.doubleclick.net cdn.jsdelivr.net connect.facebook.net script.crazyegg.com players.brightcove.net s7.addthis.com public-oce.mkt.dynamics.com assets-oce.mkt.dynamics.com *.azureedge.net siteimproveanalytics.com *.youku.com cdn.ampproject.org *.ampproject.org res2.wx.qq.com *.wx.qq.com cookie-cdn.cookiepro.com s.go-mpulse.net d.turn.com unpkg.com *.alicdn.com *.mmstat.com *.sojern.com s.pinimg.com *.pinterest.com *.taboola.com dsp.meve-tech.com dsp-media.eskimi.com scripts.simpleanalyticscdn.com; script-src-elem 'self' 'unsafe-eval' 'unsafe-inline' assets.adobedtm.com rum.hlx.page analytics.google.com www.googletagmanager.com *.googleadservices.com www.google-analytics.com www.google.com www.gstatic.com www.recaptcha.net *.mapbox.com *.doubleclick.net cdn.jsdelivr.net connect.facebook.net script.crazyegg.com players.brightcove.net s7.addthis.com public-oce.mkt.dynamics.com assets-oce.mkt.dynamics.com *.azureedge.net siteimproveanalytics.com webpack: *.youku.com cdn.ampproject.org *.ampproject.org res2.wx.qq.com *.wx.qq.com cookie-cdn.cookiepro.com s.go-mpulse.net d.turn.com unpkg.com *.alicdn.com *.mmstat.com *.sojern.com s.pinimg.com *.pinterest.com *.taboola.com dsp.meve-tech.com dsp-media.eskimi.com scripts.simpleanalyticscdn.com; worker-src 'self' 'unsafe-inline' blob:; frame-src 'self' blob: *.doubleclick.net *.facebook.com maps.google.com www.google.com www.recaptcha.net *.youku.com cdn.ampproject.org *.ampproject.org *.alicdn.com *.alibaba.com *.taobao.com *.mmstat.com *.ykimg.com app.powerbi.com omny.fm *.alantgeo.com.au www.google.com www.youtube.com s.pinimg.com *.pinterest.com *.taboola.com; child-src 'self' blob: *.doubleclick.net *.facebook.com maps.google.com www.google.com www.recaptcha.net *.youku.com cdn.ampproject.org *.ampproject.org *.alicdn.com *.alibaba.com *.taobao.com *.mmstat.com *.ykimg.com app.powerbi.com omny.fm *.alantgeo.com.au www.google.com www.youtube.com s.pinimg.com *.pinterest.com *.taboola.com; frame-ancestors 'self' https://hotlist.australia.com https://mediakit.australia.com;

@@ -1,0 +1,13 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:23:23 GMT
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=183,cfOrigin;dur=6
+Location: https://accounts.builtin.com/connect/authorize?client_id=9c5154bf-6ad0-11ef-acd4-0ab54c79a979&redirect_uri=https%3A%2F%2Fbuiltin.com%2Fauth%2Fsignin-oidc&response_type=code&scope=openid%20profile%20offline_access%20roles%20email%20api-external%20identity-mgmt&code_challenge=s4JvuZwvXL3JBQ07dASi9YY59QnuMDShRd86_rz153M&code_challenge_method=S256&response_mode=form_post&nonce=639124394035195154.Y2ZjNjdmZGMtMDc0YS00ZjZhLThmOWUtYTI4OTkxNWQ4YWJlZDI2MmU5NWItMGI5My00NTVjLTkxNjgtNzc3YTUwMDcwMDZh&prompt=create&state=CfDJ8Ctv91PXP0tAmk1_u-z8yJ5AlZ38XOl4UXuRjLIDjuHHZfUar7jYt2Dz6XXxKpTIdiGhkuBxNI3EZZa5Ej9uuJ7hpVsQ483BiQtz2ulB_Cfe93IxnRd1DjPDP2y_FsMmwR8bf5yuUeMHQlbOtHocXsmR3oPzcgZTZfF7a-Y962V1dAnEG2KswXjsk0ZASMi2-74dRFm_aw3BeyWEeMQaesGJDKQmnlAcWxa8nt_8G96BQmG98MwgOSdtf5UMfuhP2HRf7abuB3UuWshKXijKap_-Si5bPYW9DeZkP-ni46vmTgNd0pnV0UZoFcPzN578U-zq2fbhvEr5Hfp_z4jx1QiCpR6_hT65b_oQexrGl_V84wCzV5VBlSbWaCvOLX8EVaH7w26Ha5HnKouIkBT8Xwp_KvJbA8UMSIRjWKmCJmXwqlxfevLo_qPQ2-IBnNV1mbAgCq-161KVVPfHqMJLd9k&x-client-SKU=ID_NET9_0&x-client-ver=8.12.1.0
+Server: cloudflare
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Set-Cookie: .AspNetCore.OpenIdConnect.Nonce.CfDJ8Ctv91PXP0tAmk1_u-z8yJ6pBCAMlvDhb6NTgb7ToxYvJ26mElbZ_C2v68xAz20pxcFMVZWOyWgPXdMNd-lvxCqlGVtAec72-QFYAJfWFRUcxlmSg5AJVQblGKhTEf3VuvDeMjXkn65cwWmj771ziWhnfEdJWDpL7GSLk9EQVqy25nEJpO2U4xF2rKFACJGGjSm04sOk9ZEoTW8I0Ja7-L8Yo3W9zeVEzKgsWicbqEPsD6s3Sh4WzICBZ0xTBXJyJ43pLecKVmgKtu3Aewzlkbc=N; expires=Wed, 22 Apr 2026 07:38:23 GMT; path=/auth/signin-oidc; secure; samesite=none; httponly
+Set-Cookie: .AspNetCore.Correlation.k0cEO8G546Md6RNokJSd5G6YiZAzLi1ZoHis0lrBXc0=N; expires=Wed, 22 Apr 2026 07:38:23 GMT; path=/auth/signin-oidc; secure; samesite=none; httponly
+Set-Cookie: __cf_bm=tcloNa9O5rXE8ZYT4bb6cfhY1Hb9Nrg4VReSzBrhpEk-1776842603.4206393-1.0.1.1-YL3kxOFhPJdL7I1K2HdJXK_5Fl096REboMI_X7eZt5_zbMp3DoytPjPXmq6RkImehHPsF3_Ve.rq2X2GAvGYNDW3Db54PJJ8BIFOPtzFKkcnSQ3i8TWrs3v6gvLyGEG4; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:53:23 GMT
+Cf-Cache-Status: DYNAMIC
+Cf-Ray: 9f02e1ff5919a9a8-CGY
+Alt-Svc: h3=":443"; ma=86400

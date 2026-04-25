@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:53 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/bombora-beach-house-at-caves-beach-villas/
+Set-Cookie: PHPSESSID=j9rc0gnnpcjq0dpjbo9qkjl7qd; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:53 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=2,cfOrigin;dur=192
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZGamoEcH0K90JlnmiQoq3%2BZjhOLxn4KHthv5oy8MVpUkuA%2FyiW01AURq4EbDQYopT5cKZiCwwRSAT1y34pfPZq5DYuNjkggc%2F3cws7FgHDOjxiu%2BgFEyua%2BVHB7F4yJNWqtYapOM"}]}
+Cf-Ray: 9f02419acc5085c1-HKG
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:14 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/pet-friendly/
+Set-Cookie: PHPSESSID=m90m1mjfbrc1509cifgqocf7bj; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:14 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=148
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JUrpvyBAbECLIPBZuiPXU1Or14qF1JHcZtqIvYGG5ozrz4osot6%2FlyKzdvzNwOTHNWU6nGgRKiWM8h1dgMosCOnersoNY8qGi05PQrU0kIUEywVBcd4vwW9Wk9cABAzEsMMVt3N9"}]}
+Cf-Ray: 9f02421a2ed9406d-SIN
+Alt-Svc: h3=":443"; ma=86400

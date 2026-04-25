@@ -1,0 +1,10 @@
+Content-Length: 1003
+Server: CloudFront
+Date: Wed, 22 Apr 2026 09:53:59 GMT
+Content-Type: text/html
+X-Cache: Error from cloudfront
+Via: 1.1 d0f753ffeb8036669b211657f44dbe48.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL52-P4
+X-Amz-Cf-Id: rVMisC8Z9nNtj2vrXLZDTikcjI6O04o09i2_aJR-4c8-NRLNrrhpEw==
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Accept-Ch: ECT

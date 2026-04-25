@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:03 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </vite/assets/bootstrap-light-C6QUiObW.css>; rel=preload; as=style; nopush,</assets/application-16ce5d7cfa91eee13c0d993eae2bf4ee67a58264a273cf4eedd8b18f35ac37a6.css>; rel=preload; as=style; nopush,</assets/application-c69b1829fb233b5e99095da043c2df73b43faebff67b8f49b0eb949b36d7312b.js>; rel=preload; as=script; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush,</vite/assets/admin-OxuPjdQi.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush
+Etag: W/"9d4fc7c2f9aa99df5433d2ebaee8cb79"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=c4ac3f03-dae8-4b86-961c-2cb745caf7c3; path=/; expires=Sat, 22 Apr 2028 05:38:03 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=47fd398a-caa1-4326-a01d-a21f59bb88ec; path=/; expires=Wed, 22 Apr 2026 09:38:03 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=QbgAZrTqDnBjv7in3a8lYgrtgUcnI2o0tPsC0y9XGEvzbczLd6cRHvhbHYdwG%2FYwwHLWj7Q6Nm8hohauiyjrYBcD8oN%2BkychxFpqg%2BvV6eq3sNsZJUuZlnEm4R7cJZTEZWpNBUxkPnoUJbdIlei%2BVcsEMmlB7Iz8ezYHE5CnOI0wAjInBJYuoAP7ic%2F77nXEKR0zNAAilbK7IkdQ5QHDCxl%2BhE87hxRpOeq1Mhbo8b2CYSokty5%2ByQLzVd4Oue2Wd8082lpoUSP2RNvvz8KT3F37A0lDt5n9I5NKjve%2FlExfA6%2FFyFWYjzx2VA%3D%3D--WvxIGUhB51I%2B5c0h--0lmrUzlXE5XVrUvpLijflw%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:03 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: 97b72155-3529-444d-9c84-041c9d077963
+X-Runtime: 0.020822
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 56e3c223dd26e0e46a516999a417acf4.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: lOUK5M9Qw8TfRVKx5VOIZTd-PbHFuZaPdyNOLUe_2Vrz8NXGKuc6CA==

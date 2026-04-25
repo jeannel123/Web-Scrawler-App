@@ -1,0 +1,17 @@
+Server: nginx
+Date: Wed, 22 Apr 2026 09:53:59 GMT
+Location: https://www.booking.com/company
+Nel: {"failure_fraction":0.1,"max_age":604800,"report_to":"default"}
+Report-To: {"endpoints":[{"url":"https://nellie.booking.com/report"}],"group":"default","max_age":604800}
+Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
+Content-Security-Policy-Report-Only: frame-ancestors 'none'; report-uri https://nellie.booking.com/csp-report-uri?type=report&tag=112&pid=03ce459b6071033b&e=UmFuZG9tSVYkc2RlIyh9YdPFJGDFjZSqK4Z-4dNTMVunOXB9FmO_pataUWYnjA6-J1fPxWIRUQw
+X-Xss-Protection: 1; mode=block
+Set-Cookie: bkng_sso_auth=CAIQi4nT0gIaZvPDFCVNpWI4Qeo18NqHOt2YmR3sH5W5oRURnbWD8YvL3HPziGayWwAoiiJatS2G4kV52HApR1TqKhjHKc0TRf4MVO+/CEvlPptVuU3uAHi58u/2L6ct2Yyy2rJ4nMMJLOv6dAyMaw==; Domain=.booking.com; Path=/; Expires=Fri, 21 Apr 2028 09:53:58 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: pcm_consent=analytical%3Dtrue%26countryCode%3DPH%26consentId%3D5c7b1ccb-35e9-4339-a36e-a7e7c45b0d7a%26consentedAt%3D2026-04-22T09%3A53%3A58.463Z%26expiresAt%3D2026-10-19T09%3A53%3A58.463Z%26implicit%3Dtrue%26marketing%3Dtrue%26regionCode%3D06%26regulation%3Dnone%26legacyRegulation%3Dnone; Domain=.booking.com; Path=/; Expires=Thu, 22 Apr 2027 09:53:58 GMT; HttpOnly; Secure; SameSite=Lax
+Set-Cookie: bkng=11AAAAAAAAAAAkc2RlIyh9Yaa29%2F3xUOLbOfT1zIxv%2BhTReqO%2BLlNu2jJZNym9kjVvFQ%2BlzSCMF5v4n1abfaFoM9SFA95xjFnGZjUR04IAc09%2Few%2B1Gcp0WrDdhMo8mHglb3%2B5bbEeDQ0RYzov6WBl6wxryJHJs9DdliCx%2B%2B1lm0q1YbtWmA4LT1PRI%2BAl26jwLfx%2Bb8g5992pBj9St2DSew%3D%3D; expires=Mon, 21 Apr 2031 09:53:58 GMT; domain=.booking.com; path=/; Secure; HttpOnly; SameSite=None
+X-Cache: Miss from cloudfront
+Via: 1.1 ef72233bf5fdf73e468e330458a13bf4.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL52-P4
+X-Amz-Cf-Id: V4Ez1lsA3z_VVesMKf9l2KGb8Nf8vqsqUJo7xWtmE1vk2KnpLXhjUg==
+Accept-Ch: ECT
+Server-Timing: cdn-upstream-layer;desc="REC",cdn-upstream-dns;dur=0,cdn-upstream-connect;dur=749,cdn-upstream-fbl;dur=1011,cdn-cache-miss,cdn-pop;desc="MNL52-P4",cdn-rid;desc="V4Ez1lsA3z_VVesMKf9l2KGb8Nf8vqsqUJo7xWtmE1vk2KnpLXhjUg==",cdn-downstream-fbl;dur=1075

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AFPuHOoAr2gAr0oVZ+hIUJoAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMgozPnvmPgZtZG02dAgEQgDsTiBSGbfr21DjBjPszzrXVogIPZsV05NHDJ/kFd3m/p1dDYUV1BtHk9H4Tjq12dDtoHvw0/SPOzJvyGw==",
+          "iv":"A6xYZAG7dwAAANAf",
+          "context":"zZy1/fRKUid6LF+C7aGkTQRSe6QKJzF3dmJfi4rvDW/E+cus9voQJKC0biD+tOm4MqDWAX3JpudjV5wtcuWl9QYKrwop1EjDxNeimz2VwI7n2Y+UO1FnZsbFJS+R0zJ5U1f5qAN3LbslbJVqX+mxKXRYps494x/OW9RVTBofvQ36KPPtYftLuLI8mYnFj9e1/Phk6Lm9bxn5GyNGS65n+H3Tpq0kP8dkn6HCelv72SaaWWl7WQC52Y+JC3Xtq2rx7aN8uEG91TdDXXHMqbXIGFR8RgGT1O4HQLrr4wBG0vD+ngHgKfc4VurZja3ki0EhcdNifVghHsRfR6mXO8OirW4Okxr/oUjjrfHEvHYuSXGwMwd14Z0tuQ=="
+};
+    </script>
+    <script src="https://3d02a10473ec.f9c2ae0f.ap-southeast-1.token.awswaf.com/3d02a10473ec/e159efc2207a/f9f59e2f8a0f/challenge.js"></script>
+</head>
+<body>
+    <div id="challenge-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferrer();
+        AwsWafIntegration.checkForceRefresh().then((forceRefresh) => {
+            if (forceRefresh) {
+                AwsWafIntegration.forceRefreshToken().then(() => {
+                    window.location.reload(true);
+                });
+            } else {
+                AwsWafIntegration.getToken().then(() => {
+                    window.location.reload(true);
+                });
+            }
+        });
+    </script>
+    <noscript>
+        <h1>JavaScript is disabled</h1>
+        In order to continue, we need to verify that you're not a robot.
+        This requires JavaScript. Enable JavaScript and then reload the page.
+    </noscript>
+</body>
+</html>

@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:17 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/kingscliff/
+Set-Cookie: PHPSESSID=6kgc4tg0bro7n8flcvu7t0akv9; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:17 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=197
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ZUXs3GMUJYOKe%2FRKkymP0ih1U7fs4NBBXYDPqtcsVDnAHV%2F3%2BCWUSamkSi%2Ffo6TxtHwr5stUs1cEsMa83mwO9fz90CLCRRWgVuH8MigiI9PQOSSbeSATntf25K4vf7GTN9bsyipc"}]}
+Cf-Ray: 9f02422dfa6185c1-HKG
+Alt-Svc: h3=":443"; ma=86400

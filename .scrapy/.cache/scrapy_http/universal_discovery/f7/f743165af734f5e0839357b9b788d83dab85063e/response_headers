@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:33:49 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </assets/application-16ce5d7cfa91eee13c0d993eae2bf4ee67a58264a273cf4eedd8b18f35ac37a6.css>; rel=preload; as=style; nopush,</assets/application-c69b1829fb233b5e99095da043c2df73b43faebff67b8f49b0eb949b36d7312b.js>; rel=preload; as=script; nopush,<//www.google.com/jsapi>; rel=preload; as=script; nopush,</assets/chartkick-e70665cbaf96878501333e5ddfb509f82568f8bdab212cfbd08b43dfcff35107.js>; rel=preload; as=script; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush
+Etag: W/"f1bbeda86a18f488029cd756a44d7503"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=6e9eb97b-6ec2-41b1-88d8-d6c2668d2efa; path=/; expires=Sat, 22 Apr 2028 05:33:49 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=36b76e51-4d4c-4358-8a06-f914452ff002; path=/; expires=Wed, 22 Apr 2026 09:33:49 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=rMKKQ1763nx%2FyvUWxd9b0%2FjF5XAKGLRCVd4T6HJFThmmfbf9ylC3BTrMIfYln%2BHaPGlokqs7lpfqMJIrb26VKhNdnVCLmS2QA9Faqslhh8gLJpylB0ntAjpF%2FEGUFs3mXwiHBV715zijGhfHYWqbhRkRgv7d7V6wDYJqnFKqVVg9rbtzM3Ml%2FYyVvvm999ZcWfv55Af271QUwAyFF4NpmqTj%2FF12zzI3eA72OosO%2BAnsfsdY1isGGqd%2Bd5u9QYLWSpvs%2BLVzCTbCpGDj7lJVTiKZ1iBZL5zJgkneY7ixqoHdkVpC7koaf2i8GA%3D%3D--ELtGSNGh%2FTwPkEvP--JaXTuwVam1ibC6Pm4KbRtQ%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:33:49 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: 286e8d2f-0831-4e02-a20a-eb6c2301995b
+X-Runtime: 0.013719
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 de90b60b57caf531f6185b3409a33852.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: z2l_wcfYAJkQxg3cVEo5rBoaKztxmaLSHZpGitS-F8-fn9G1lkKkdQ==

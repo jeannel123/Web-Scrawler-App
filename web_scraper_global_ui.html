@@ -1,0 +1,1223 @@
+
+<style>
+:root{
+  --font-sans:"Inter", "Segoe UI", sans-serif;
+  --font-mono:"Courier New", monospace;
+  --border-radius-sm:8px;
+  --border-radius-md:12px;
+  --border-radius-lg:18px;
+  --border-radius-xl:24px;
+  --color-background-primary:#f8f9fa;
+  --color-background-secondary:#ffffff;
+  --color-background-tertiary:#f1f3f4;
+  --color-background-accent:#e3f2fd;
+  --color-border-primary:#dadce0;
+  --color-border-secondary:#bdc1c6;
+  --color-border-tertiary:#9aa0a6;
+  --color-text-primary:#202124;
+  --color-text-secondary:#5f6368;
+  --color-text-tertiary:#80868b;
+  --color-text-accent:#1565c0;
+  --color-text-success:#2e7d32;
+  --color-background-success:#e8f5e8;
+  --color-border-success:#4caf50;
+  --color-background-info:#e3f2fd;
+  --color-border-info:#2196f3;
+  --color-background-warning:#fff3e0;
+  --color-border-warning:#ff9800;
+  --color-background-error:#ffebee;
+  --color-border-error:#f44336;
+}
+*{box-sizing:border-box;margin:0;padding:0;}
+html, body{height:100%;background:#f1f3f4;}
+body{font-family:var(--font-sans);font-size:14px;color:var(--color-text-primary);background:var(--color-background-primary);}
+.app-container{display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px;background:linear-gradient(135deg, #f1f3f4 0%, #e8eaf6 100%);}
+.app{max-width:1400px;width:100%;height:90vh;min-height:700px;background:#ffffff;border-radius:var(--border-radius-xl);box-shadow:0 20px 60px rgba(0,0,0,0.08), 0 8px 24px rgba(0,0,0,0.04);overflow:hidden;display:flex;flex-direction:column;}
+.app{display:flex;height:100vh;min-height:700px;overflow:hidden;}
+.app-content-wrapper{display:flex;flex-direction:column;flex:1;overflow:hidden;}
+.content-inner{flex:1;overflow-y:auto;overflow-x:hidden;}
+.sidebar{width:220px;min-width:220px;background:#f8f9fa;border-right:1px solid var(--color-border-primary);display:flex;flex-direction:column;}
+.logo{padding:22px 22px 18px;border-bottom:1px solid var(--color-border-primary);}
+.logo-title{font-size:18px;font-weight:700;color:var(--color-text-accent);letter-spacing:.08em;}
+.logo-sub{font-size:11px;color:var(--color-text-secondary);margin-top:4px;}
+.nav{padding:16px 0;flex:1;}
+.nav-sec{font-size:10px;font-weight:600;color:var(--color-text-tertiary);padding:10px 20px 6px;text-transform:uppercase;letter-spacing:.08em;}
+.nav-item{display:flex;align-items:center;gap:10px;padding:12px 20px;cursor:pointer;color:var(--color-text-secondary);font-size:13px;border-left:3px solid transparent;transition:all .2s;border-radius:0 14px 14px 0;}
+.nav-item:hover{background:rgba(21,101,192,0.06);color:var(--color-text-primary);}
+.nav-item.active{background:var(--color-background-accent);color:var(--color-text-accent);border-left-color:#1565c0;font-weight:600;}
+.main{flex:1;display:flex;flex-direction:column;overflow:hidden;}
+.topbar{background:transparent;padding:18px 24px 16px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid var(--color-border-primary);}
+.topbar-left{display:flex;align-items:center;gap:12px;}
+.page-title{font-size:20px;font-weight:700;letter-spacing:.02em;color:var(--color-text-primary);}
+.badge{font-size:12px;padding:6px 12px;border-radius:999px;background:var(--color-background-success);color:var(--color-text-success);border:1px solid var(--color-border-success);font-weight:600;}
+.topbar-right{display:flex;align-items:center;gap:12px;flex-wrap:wrap;}
+.btn{padding:10px 18px;border-radius:999px;font-size:13px;cursor:pointer;border:1px solid var(--color-border-secondary);background:#ffffff;color:var(--color-text-primary);font-family:var(--font-sans);transition:all .2s;box-shadow:0 2px 8px rgba(0,0,0,0.04);}
+.btn:hover{background:var(--color-background-tertiary);}
+.btn-primary{background:#1565c0;color:#ffffff;border-color:#1565c0;}
+.btn-primary:hover{background:#0d47a1;}
+.btn-danger{background:#d32f2f;color:#ffffff;border-color:#d32f2f;}
+.btn-danger:hover{background:#b71c1c;}
+.content{flex:1;overflow-y:auto;padding:24px 26px 28px;background:var(--color-background-primary);}
+#view-data{display:none;}
+#view-data[style=""]{display:flex;flex-direction:column;padding:0;overflow:hidden;}
+#view-data {flex:1;}
+
+.metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-bottom:22px;}
+.metric-card{background:#ffffff;border:1px solid var(--color-border-primary);border-radius:var(--border-radius-md);padding:18px 20px;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .2s, box-shadow .2s;}
+.metric-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+.metric-label{font-size:11px;color:var(--color-text-tertiary);margin-bottom:10px;font-weight:700;text-transform:uppercase;letter-spacing:.09em;}
+.metric-value{font-size:28px;font-weight:700;line-height:1.05;}
+.metric-sub{font-size:12px;color:var(--color-text-secondary);margin-top:8px;}
+.section-card{background:#ffffff;border:1px solid var(--color-border-primary);border-radius:var(--border-radius-lg);margin-bottom:18px;overflow:hidden;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .2s, box-shadow .2s;}
+.section-card:hover{transform:translateY(-1px);box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+.section-header{padding:18px 22px;border-bottom:1px solid var(--color-border-primary);display:flex;align-items:center;justify-content:space-between;gap:12px;}
+.section-title{font-size:15px;font-weight:700;color:var(--color-text-primary);}
+.toolbar{padding:18px 22px;border-bottom:1px solid var(--color-border-primary);display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:#ffffff;}
+.filters-group{display:flex;align-items:center;gap:14px;flex:0 1 auto;}
+.filter-control{display:flex;align-items:center;gap:8px;}
+.filter-label{font-size:12px;font-weight:600;color:var(--color-text-secondary);white-space:nowrap;}
+.actions-group{display:flex;align-items:center;gap:12px;margin-left:20px;}
+.search-wrap{position:relative;flex:1;min-width:220px;}
+.search-wrap input{width:100%;padding:11px 14px 11px 34px;border-radius:var(--border-radius-md);border:1px solid var(--color-border-secondary);background:#ffffff;font-size:14px;color:var(--color-text-primary);font-family:var(--font-sans);}
+.search-icon{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:var(--color-text-tertiary);font-size:14px;pointer-events:none;}
+select{padding:10px 14px;border-radius:var(--border-radius-md);border:1px solid var(--color-border-secondary);background:#ffffff;font-size:14px;color:var(--color-text-primary);font-family:var(--font-sans);cursor:pointer;min-width:140px;}
+select.filter-select{min-width:160px;}
+.table-container{display:flex;flex-direction:column;flex:1;overflow:hidden;}
+.table-wrap{flex:1;overflow-x:hidden;border-top:1px solid var(--color-border-primary);background:#ffffff;}
+html {
+  overflow-y: scroll;
+}
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #c1c1c1;
+  border-radius: 6px;
+  border: 3px solid #f1f1f1;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+.scraper-section {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+  padding: 32px;
+}
+
+.scraper-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.scraper-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.scraper-title::before {
+  content: '';
+  width: 4px;
+  height: 28px;
+  background: linear-gradient(180deg, #4CAF50, #45a049);
+  border-radius: 2px;
+}
+
+.scraper-toolbar {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  padding: 20px;
+  background: #f8f9fb;
+  border-radius: 12px;
+  border: 1px solid #e8eef7;
+}
+
+.scraper-search {
+  flex: 1;
+  min-width: 250px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1.5px solid #e0e6f2;
+  transition: all 0.3s ease;
+}
+
+.scraper-search:focus-within {
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.scraper-search input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  width: 100%;
+  color: #333;
+  background: transparent;
+}
+
+.scraper-search input::placeholder {
+  color: #bbb;
+}
+
+.scraper-select {
+  padding: 10px 16px;
+  border: 1.5px solid #e0e6f2;
+  border-radius: 10px;
+  background: white;
+  font-size: 13px;
+  color: #555;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  appearance: none;
+  padding-right: 32px;
+  min-width: 140px;
+}
+
+.scraper-select:hover {
+  border-color: #4CAF50;
+  background: #f9fff8;
+}
+
+.scraper-select:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.scraper-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: 1.5px solid #e0e6f2;
+  background: white;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.scraper-btn:hover {
+  border-color: #999;
+  background: #f5f5f5;
+  transform: translateY(-1px);
+}
+
+.scraper-btn-primary {
+  background: #4CAF50;
+  color: white;
+  border-color: #4CAF50;
+}
+
+.scraper-btn-primary:hover {
+  background: #45a049;
+  border-color: #45a049;
+}
+
+.scraper-btn-danger {
+  color: #d32f2f;
+  border-color: #ffcdd2;
+  background: #ffebee;
+}
+
+.scraper-btn-danger:hover {
+  background: #ffcdd2;
+  border-color: #d32f2f;
+}
+
+.scraper-table-wrap {
+  overflow-x: hidden;
+  border-radius: 12px;
+  border: 1px solid #e8eef7;
+  background: white;
+}
+
+.scraper-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 1200px;
+}
+
+.scraper-table thead {
+  background: linear-gradient(90deg, #f8f9fb 0%, #f0f1f7 100%);
+  border-bottom: 2px solid #e0e6f2;
+}
+
+.scraper-table th {
+  padding: 16px 18px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 700;
+  color: #555;
+  letter-spacing: 0.3px;
+  white-space: nowrap;
+}
+
+.scraper-table td {
+  padding: 16px 18px;
+  font-size: 13px;
+  color: #666;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.scraper-table tbody tr {
+  border-bottom: 1px solid #f0f0f0;
+  transition: all 0.2s ease;
+}
+
+.scraper-table tbody tr:hover {
+  background: #f8fafc;
+}
+
+.scraper-empty {
+  padding: 36px;
+  text-align: center;
+  color: #666;
+  font-size: 13px;
+}
+table{width:100%;border-collapse:separate;border-spacing:0 12px;font-size:13px;min-width:1200px;background:transparent;}
+thead th{padding:16px 14px;text-align:left;font-size:12px;font-weight:700;color:var(--color-text-secondary);background:var(--color-background-tertiary);border:none;white-space:nowrap;cursor:pointer;user-select:none;}
+thead th:first-child{padding-left:18px;}
+thead th:hover{color:var(--color-text-primary);}
+.sort-arrow{font-size:9px;margin-left:4px;opacity:.5;}
+tbody tr{background:#ffffff;border:1px solid transparent;border-radius:14px;box-shadow:0 2px 8px rgba(0,0,0,0.04);transition:transform .15s,background .15s;}
+tbody tr:hover{background:#f8f9fa;transform:translateY(-1px);box-shadow:0 4px 16px rgba(0,0,0,0.08);}
+tbody td{padding:14px 14px;vertical-align:middle;border:none;}
+tbody td:first-child{padding-left:18px;}
+.td-link{color:#1565c0;text-decoration:none;font-size:12px;white-space:nowrap;}
+.td-link:hover{text-decoration:underline;}
+.tag{display:inline-flex;align-items:center;justify-content:center;font-size:11px;padding:6px 12px;border-radius:999px;font-weight:700;white-space:nowrap;letter-spacing:.01em;}
+.tag-blue{background:#e3f2fd;color:#1565c0;}
+.tag-teal{background:#e0f2f1;color:#00695c;}
+.tag-amber{background:#fff3e0;color:#e65100;}
+.tag-purple{background:#f3e5f5;color:#7b1fa2;}
+.tag-coral{background:#fce4ec;color:#c2185b;}
+.tag-green{background:#e8f5e8;color:#2e7d32;}
+.chk{width:16px;height:16px;cursor:pointer;accent-color:#1565c0;}
+.actions{display:flex;gap:6px;}
+.icon-btn{background:none;border:none;cursor:pointer;color:var(--color-text-secondary);padding:6px 8px;border-radius:8px;font-size:13px;transition:all .15s;}
+.icon-btn:hover{background:var(--color-background-tertiary);color:var(--color-text-primary);}
+.pagination{padding:16px 22px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--color-border-primary);}
+.pg-info{font-size:12px;color:var(--color-text-secondary);}
+.pg-btns{display:flex;gap:8px;}
+.pg-btn{padding:6px 12px;border-radius:999px;border:1px solid var(--color-border-secondary);background:#ffffff;font-size:12px;cursor:pointer;color:var(--color-text-primary);}
+.pg-btn.active-pg{background:#1565c0;color:#fff;border-color:#1565c0;}
+.pg-btn:hover:not(.active-pg){background:var(--color-background-tertiary);}
+.phone-cell{display:flex;align-items:center;gap:8px;white-space:nowrap;}
+.flag{font-size:15px;line-height:1;}
+.country-code{font-size:11px;color:var(--color-text-secondary);font-family:var(--font-mono);}
+.jobs-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:18px;}
+.job-card{border:1px solid var(--color-border-primary);border-radius:var(--border-radius-md);padding:18px;background:#ffffff;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .2s, box-shadow .2s;}
+.job-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(0,0,0,0.08);}
+.job-name{font-size:14px;font-weight:700;color:var(--color-text-primary);}
+.job-meta{font-size:12px;color:var(--color-text-secondary);margin-top:6px;}
+.progress-wrap{margin-top:14px;}
+.progress-label{display:flex;justify-content:space-between;font-size:11px;color:var(--color-text-secondary);margin-bottom:6px;}
+.progress-bar{height:8px;border-radius:999px;background:rgba(21,101,192,0.12);overflow:hidden;}
+.progress-fill{height:100%;border-radius:999px;}
+.status-dot{width:8px;height:8px;border-radius:50%;display:inline-block;margin-right:6px;}
+.dot-green{background:#4caf50;}
+.dot-amber{background:#ff9800;}
+.dot-gray{background:#9e9e9e;}
+.dot-blue{background:#2196f3;}
+.tab-bar{display:flex;border-bottom:1px solid var(--color-border-primary);padding:0 18px;}
+.tab{padding:12px 16px;font-size:13px;cursor:pointer;color:var(--color-text-secondary);border-bottom:3px solid transparent;transition:all .2s;white-space:nowrap;}
+.tab:hover{color:var(--color-text-primary);}
+.tab.active{color:#1565c0;border-bottom-color:#1565c0;font-weight:700;}
+.tab-panel{display:none;}
+.tab-panel.active{display:block;}
+.form-group{margin-bottom:16px;}
+.form-label{font-size:12px;font-weight:700;color:var(--color-text-secondary);margin-bottom:8px;display:block;}
+.form-input{width:100%;padding:12px 14px;border-radius:var(--border-radius-md);border:1px solid var(--color-border-secondary);background:#ffffff;font-size:13px;color:var(--color-text-primary);font-family:var(--font-sans);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.phone-input-wrap{display:flex;gap:10px;}
+.phone-input-wrap select{width:160px;min-width:130px;font-size:12px;}
+.phone-input-wrap input{flex:1;}
+.modal-bg{display:none;position:absolute;inset:0;background:rgba(0,0,0,.3);z-index:50;align-items:flex-start;justify-content:center;padding-top:40px;overflow-y:auto;}
+.modal-bg.open{display:flex;}
+.modal{background:#ffffff;border-radius:var(--border-radius-lg);border:1px solid var(--color-border-primary);width:520px;max-width:96vw;box-shadow:0 20px 60px rgba(0,0,0,0.15);}
+.modal-header{padding:20px 22px;border-bottom:1px solid var(--color-border-primary);display:flex;justify-content:space-between;align-items:center;}
+.modal-title{font-size:16px;font-weight:700;}
+.modal-body{padding:20px;max-height:60vh;overflow-y:auto;}
+.modal-footer{padding:16px 22px;border-top:1px solid var(--color-border-primary);display:flex;justify-content:flex-end;gap:10px;}
+.empty-state{padding:36px;text-align:center;color:var(--color-text-secondary);font-size:13px;}
+.toast{position:absolute;bottom:20px;right:20px;background:#ffffff;border:1px solid var(--color-border-primary);border-left:4px solid #4caf50;border-radius:var(--border-radius-md);padding:12px 16px;font-size:13px;z-index:200;display:none;align-items:center;gap:8px;box-shadow:0 8px 24px rgba(0,0,0,0.1);}
+.toast.show{display:flex;}
+.loc-cell{white-space:nowrap;font-size:12px;}
+.region-chip{font-size:10px;color:var(--color-text-tertiary);margin-left:4px;}
+</style>
+
+<div class="app-container">
+  <div class="app" id="app" style="position:relative;">
+  <div class="sidebar">
+    <div class="logo">
+      <div class="logo-title">⬡ DataScrape</div>
+      <div class="logo-sub">Web Scraper v2.0</div>
+    </div>
+    <nav class="nav">
+      <div class="nav-sec">Main</div>
+      <div class="nav-item active" onclick="navigate('dashboard',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="1" width="6" height="6" rx="1.5" fill="currentColor" opacity=".8"/><rect x="9" y="1" width="6" height="6" rx="1.5" fill="currentColor" opacity=".8"/><rect x="1" y="9" width="6" height="6" rx="1.5" fill="currentColor" opacity=".5"/><rect x="9" y="9" width="6" height="6" rx="1.5" fill="currentColor" opacity=".5"/></svg>
+        Dashboard
+      </div>
+      <div class="nav-item" onclick="navigate('data',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="2" rx="1" fill="currentColor" opacity=".8"/><rect x="2" y="7" width="12" height="2" rx="1" fill="currentColor" opacity=".6"/><rect x="2" y="11" width="8" height="2" rx="1" fill="currentColor" opacity=".4"/></svg>
+        Extracted Data
+      </div>
+      <div class="nav-item" onclick="navigate('scraper',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.2"/><path d="M8 4v4l3 2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        Scraper Jobs
+      </div>
+      <div class="nav-sec">Config</div>
+      <div class="nav-item" onclick="navigate('schedule',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="2" y="3" width="12" height="11" rx="1.5" stroke="currentColor" stroke-width="1.2"/><path d="M5 2v2M11 2v2M2 7h12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+        Scheduler
+      </div>
+      <div class="nav-item" onclick="navigate('proxy',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2L14 6v8H2V6L8 2z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+        Proxy & Anti-Block
+      </div>
+      <div class="nav-item" onclick="navigate('export',this)">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 2v8M5 7l3 3 3-3M2 13h12" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Export Data
+      </div>
+    </nav>
+    <div style="padding:12px 20px;border-top:0.5px solid var(--color-border-primary);">
+      <div style="font-size:11px;color:var(--color-text-secondary);margin-bottom:6px;">System Status</div>
+      <div style="font-size:12px;display:flex;align-items:center;gap:5px;"><span class="status-dot dot-green"></span>Engine running</div>
+      <div style="font-size:12px;display:flex;align-items:center;gap:5px;margin-top:3px;"><span class="status-dot dot-blue"></span>3 jobs active</div>
+      <div style="font-size:12px;display:flex;align-items:center;gap:5px;margin-top:3px;"><span class="status-dot dot-green"></span>IP rotation ON</div>
+    </div>
+  </div>
+
+  <div class="main">
+    <div class="topbar">
+      <div class="topbar-left">
+        <span class="page-title" id="page-title">Dashboard</span>
+        <span class="badge" id="page-badge">Live</span>
+      </div>
+      <div class="topbar-right">
+        <button class="btn" onclick="openModal('newJobModal')">+ New Job</button>
+        <button class="btn btn-primary" onclick="toast('All active jobs started')">Run All</button>
+      </div>
+    </div>
+
+    <div class="content" id="main-content">
+
+      <!-- DASHBOARD -->
+      <div id="view-dashboard">
+        <div class="metrics">
+          <div class="metric-card">
+            <div class="metric-label">Total Records</div>
+            <div class="metric-value" style="color:#1565c0;">12,540</div>
+            <div class="metric-sub">↑ 340 today · 58 countries</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Active Jobs</div>
+            <div class="metric-value" style="color:#1565c0;">3</div>
+            <div class="metric-sub">2 scheduled · 1 running</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Success Rate</div>
+            <div class="metric-value" style="color:#2e7d32;">97.2%</div>
+            <div class="metric-sub">Last 30 days</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-label">Failed Jobs</div>
+            <div class="metric-value" style="color:#d32f2f;">5</div>
+            <div class="metric-sub">Pending retry</div>
+          </div>
+        </div>
+        <div class="section-card">
+          <div class="section-header">
+            <span class="section-title">Active Jobs</span>
+            <button class="btn" style="font-size:12px;padding:4px 10px;" onclick="navigate('scraper',document.querySelectorAll('.nav-item')[2])">View all</button>
+          </div>
+          <div class="jobs-grid">
+            <div class="job-card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+                <div><div class="job-name">LinkedIn Global Lead Extractor</div><div class="job-meta"><span class="status-dot dot-green"></span>Running · 4,210 records · 34 countries</div></div>
+                <span class="tag tag-blue">Daily</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-label"><span>Progress</span><span>78%</span></div><div class="progress-bar"><div class="progress-fill" style="width:78%;background:#1565c0;"></div></div></div>
+            </div>
+            <div class="job-card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+                <div><div class="job-name">APAC Company Directory</div><div class="job-meta"><span class="status-dot dot-amber"></span>Queued · 2,890 records · 12 countries</div></div>
+                <span class="tag tag-amber">Weekly</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-label"><span>Progress</span><span>41%</span></div><div class="progress-bar"><div class="progress-fill" style="width:41%;background:#ff9800;"></div></div></div>
+            </div>
+            <div class="job-card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+                <div><div class="job-name">EMEA Industry Portal</div><div class="job-meta"><span class="status-dot dot-green"></span>Running · 5,440 records · 28 countries</div></div>
+                <span class="tag tag-teal">Custom</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-label"><span>Progress</span><span>91%</span></div><div class="progress-bar"><div class="progress-fill" style="width:91%;background:#00695c;"></div></div></div>
+            </div>
+            <div class="job-card">
+              <div style="display:flex;justify-content:space-between;align-items:flex-start;">
+                <div><div class="job-name">Americas Job Board Monitor</div><div class="job-meta"><span class="status-dot dot-gray"></span>Idle · 0 records</div></div>
+                <span class="tag tag-purple">Manual</span>
+              </div>
+              <div class="progress-wrap"><div class="progress-label"><span>Progress</span><span>0%</span></div><div class="progress-bar"><div class="progress-fill" style="width:0%;background:#7b1fa2;"></div></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="section-card">
+          <div class="section-header">
+            <span class="section-title">Recent Extractions Preview</span>
+            <button class="btn" style="font-size:12px;padding:4px 10px;" onclick="navigate('data',document.querySelectorAll('.nav-item')[1])">Full table</button>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Company</th><th>Contact</th><th>Job Title</th><th>Email</th><th>Phone</th><th>Country</th><th>Source</th></tr></thead>
+              <tbody id="preview-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXTRACTED DATA -->
+      <div id="view-data" style="display:none;flex:1;overflow:hidden;flex-direction:column;">
+        <div class="section-card" style="flex:1;margin-bottom:0;overflow:hidden;display:flex;flex-direction:column;border-radius:0;">
+          <div class="section-header">\n            <span class="section-title">EXTRACTED DATA</span>\n          </div>
+          <div class="toolbar">
+            <div class="search-wrap">
+              <span class="search-icon">⌕</span>
+              <input type="text" placeholder="Search name, company, email, country..." id="search-input" oninput="filterTable()" style="font-size:13px;">
+            </div>
+            <div class="filters-group">
+              <select id="filter-country" onchange="filterTable()" class="filter-select">
+                <option value="">All Countries</option>
+              </select>
+              <select id="filter-industry" onchange="filterTable()" class="filter-select">
+                <option value="">All Industries</option>
+                <option>Technology</option><option>Finance</option><option>Healthcare</option>
+                <option>Marketing</option><option>Consulting</option><option>Retail</option>
+                <option>Manufacturing</option><option>Education</option><option>Logistics</option>
+              </select>
+              <select id="filter-source" onchange="filterTable()" class="filter-select">
+                <option value="">All Sources</option>
+                <option>LinkedIn</option><option>Company Website</option><option>Industry Portal</option><option>Job Board</option>
+              </select>
+            </div>
+            <div class="actions-group">
+              <button class="btn btn-danger" style="font-size:14px;padding:8px 14px;white-space:nowrap;" onclick="deleteSelected()">Delete Selected</button>
+              <button class="btn" style="font-size:14px;padding:8px 14px;white-space:nowrap;" onclick="toast('0 duplicates found — data is clean')">De-duplicate</button>
+            </div>
+          </div>
+          <div class="table-container">
+            <div class="table-wrap">
+              <table id="data-table">\n                <thead><tr>\n                  <th>LinkedIn URL</th>\n                  <th>Company Name</th>\n                  <th>Contact Person</th>\n                  <th>Job Title</th>\n                  <th>Email</th>\n                  <th>Phone Number (based on country code)</th>\n                  <th>Industry</th>\n                  <th>Location</th>\n                  <th>Website URL</th>\n                  <th>Sources</th>\n                </tr></thead>
+                <tbody id="data-tbody">
+                  <tr><td colspan="12" style="padding:24px;text-align:center;color:var(--color-text-secondary);font-size:13px;">No data yet — extracted records will appear here</td></tr>
+                  <tr><td colspan="12" style="padding:24px;text-align:center;color:var(--color-text-secondary);font-size:13px;">No data yet — extracted records will appear here</td></tr>
+                  <tr><td colspan="12" style="padding:24px;text-align:center;color:var(--color-text-secondary);font-size:13px;">No data yet — extracted records will appear here</td></tr>
+                  <tr><td colspan="12" style="padding:24px;text-align:center;color:var(--color-text-secondary);font-size:13px;">No data yet — extracted records will appear here</td></tr>
+                  <tr><td colspan="12" style="padding:24px;text-align:center;color:var(--color-text-secondary);font-size:13px;">No data yet — extracted records will appear here</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+          <div class="pagination" style="border-top:1px solid var(--color-border-primary);background:#ffffff;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span class="pg-info" id="pg-info">No records to display</span>
+              <select id="page-size" onchange="renderPage(1)" style="font-size:12px;padding:3px 8px;">
+                <option value="15">15 / page</option>
+                <option value="25">25 / page</option>
+                <option value="50">50 / page</option>
+              </select>
+            </div>
+            <div class="pg-btns" id="pg-btns"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCRAPER JOBS -->
+      <div id="view-scraper" style="display:none;">
+        <div class="scraper-section">
+          <div class="scraper-header">
+            <h2 class="scraper-title">SCRAPER JOBS</h2>
+            <button class="scraper-btn scraper-btn-primary" onclick="openModal('newJobModal')">+ New Job</button>
+          </div>
+          <div class="scraper-toolbar">
+            <div class="scraper-search">
+              <span style="color:#999;font-size:16px;">🔍</span>
+              <input type="text" placeholder="Search jobs..." id="scraper-search-input">
+            </div>
+            <select class="scraper-select" id="scraper-status-filter">
+              <option value="">All Status</option>
+              <option value="running">Running</option>
+              <option value="queued">Queued</option>
+              <option value="idle">Idle</option>
+              <option value="failed">Failed</option>
+            </select>
+            <select class="scraper-select" id="scraper-schedule-filter">
+              <option value="">All Schedules</option>
+              <option value="daily">Daily</option>
+              <option value="weekly">Weekly</option>
+              <option value="monthly">Monthly</option>
+              <option value="manual">Manual</option>
+              <option value="custom">Custom CRON</option>
+            </select>
+            <button class="scraper-btn scraper-btn-danger" onclick="toast('Selected jobs deleted')">Delete Selected</button>
+            <button class="scraper-btn" onclick="toast('Duplicates removed')">De-duplicate</button>
+          </div>
+          <div class="scraper-table-wrap">
+            <table class="scraper-table">
+              <thead>
+                <tr>
+                  <th style="width: 12%;">Job Name</th>
+                  <th style="width: 18%;">Target URL</th>
+                  <th style="width: 12%;">Schedule</th>
+                  <th style="width: 12%;">Technique</th>
+                  <th style="width: 10%;">Status</th>
+                  <th style="width: 10%;">Progress</th>
+                  <th style="width: 10%;">Records</th>
+                  <th style="width: 16%;">Actions</th>
+                </tr>
+              </thead>
+              <tbody id="scraper-tbody">
+                <tr>
+                  <td style="font-weight:600;">LinkedIn Global Lead Extractor</td>
+                  <td class="td-link">linkedin.com/jobs/search</td>
+                  <td><span class="tag tag-blue">Daily 09:00</span></td>
+                  <td><span class="tag tag-purple">JS Rendering</span></td>
+                  <td><span class="status-dot dot-green"></span>Running</td>
+                  <td>78%</td>
+                  <td>4,210</td>
+                  <td>
+                    <div class="actions">
+                      <button class="icon-btn" onclick="toast('Job paused')">⏸</button>
+                      <button class="icon-btn" onclick="toast('Running now')">▶</button>
+                      <button class="icon-btn" onclick="openModal('configModal')">⚙</button>
+                      <button class="icon-btn" onclick="toast('Job deleted')">🗑</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="font-weight:600;">APAC Company Directory</td>
+                  <td class="td-link">apac-companies.com</td>
+                  <td><span class="tag tag-amber">Weekly Mon</span></td>
+                  <td><span class="tag tag-teal">HTML Parsing</span></td>
+                  <td><span class="status-dot dot-amber"></span>Queued</td>
+                  <td>41%</td>
+                  <td>2,890</td>
+                  <td>
+                    <div class="actions">
+                      <button class="icon-btn" onclick="toast('Running now')">▶</button>
+                      <button class="icon-btn" onclick="openModal('configModal')">⚙</button>
+                      <button class="icon-btn" onclick="toast('Job deleted')">🗑</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="font-weight:600;">EMEA Industry Portal</td>
+                  <td class="td-link">emea-portal.io</td>
+                  <td><span class="tag tag-teal">Custom CRON</span></td>
+                  <td><span class="tag tag-purple">JS Rendering</span></td>
+                  <td><span class="status-dot dot-green"></span>Running</td>
+                  <td>91%</td>
+                  <td>5,440</td>
+                  <td>
+                    <div class="actions">
+                      <button class="icon-btn" onclick="toast('Job paused')">⏸</button>
+                      <button class="icon-btn" onclick="toast('Running now')">▶</button>
+                      <button class="icon-btn" onclick="openModal('configModal')">⚙</button>
+                      <button class="icon-btn" onclick="toast('Job deleted')">🗑</button>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td style="font-weight:600;">Americas Job Board Monitor</td>
+                  <td class="td-link">jobboard.us</td>
+                  <td><span class="tag tag-purple">Manual</span></td>
+                  <td><span class="tag tag-teal">HTML Parsing</span></td>
+                  <td><span class="status-dot dot-gray"></span>Idle</td>
+                  <td>0%</td>
+                  <td>0</td>
+                  <td>
+                    <div class="actions">
+                      <button class="icon-btn" onclick="toast('Running now')">▶</button>
+                      <button class="icon-btn" onclick="openModal('configModal')">⚙</button>
+                      <button class="icon-btn" onclick="toast('Job deleted')">🗑</button>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="pagination" style="border-top:1px solid #e8eef7;background:#ffffff;margin-top:16px;padding:16px 22px;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span class="pg-info" id="scraper-pg-info">Showing 1-4 of 4 jobs</span>
+              <select id="scraper-page-size" style="font-size:12px;padding:3px 8px;">
+                <option value="15">15 / page</option>
+                <option value="25">25 / page</option>
+                <option value="50">50 / page</option>
+              </select>
+            </div>
+            <div class="pg-btns" id="scraper-pg-btns">
+              <button class="pg-btn active-pg">1</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SCHEDULE -->
+      <div id="view-schedule" style="display:none;">
+        <div class="section-card">
+          <div class="section-header"><span class="section-title">Job Scheduler</span></div>
+          <div style="padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+            <div>
+              <div class="form-group"><label class="form-label">Select Job</label>
+                <select class="form-input"><option>LinkedIn Global Lead Extractor</option><option>APAC Company Directory</option><option>EMEA Industry Portal</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">Frequency</label>
+                <select class="form-input" id="freq-sel" onchange="updateCron()"><option>Daily</option><option>Weekly</option><option>Monthly</option><option>Custom CRON</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">Time (UTC)</label>
+                <input type="time" class="form-input" value="09:00">
+              </div>
+              <div class="form-group"><label class="form-label">Timezone</label>
+                <select class="form-input" id="tz-sel">
+                  <option>UTC+00:00 — London</option><option>UTC+01:00 — Paris, Berlin</option>
+                  <option>UTC+02:00 — Cairo, Athens</option><option>UTC+03:00 — Moscow, Riyadh</option>
+                  <option>UTC+04:00 — Dubai, Baku</option><option>UTC+05:00 — Islamabad</option>
+                  <option>UTC+05:30 — Mumbai, New Delhi</option><option>UTC+06:00 — Dhaka</option>
+                  <option>UTC+07:00 — Bangkok, Jakarta</option><option>UTC+08:00 — Beijing, Manila, Singapore</option>
+                  <option>UTC+09:00 — Tokyo, Seoul</option><option>UTC+10:00 — Sydney</option>
+                  <option>UTC+12:00 — Auckland</option><option>UTC-05:00 — New York</option>
+                  <option>UTC-06:00 — Chicago, Mexico City</option><option>UTC-07:00 — Denver</option>
+                  <option>UTC-08:00 — Los Angeles</option><option>UTC-03:00 — São Paulo</option>
+                  <option>UTC-04:00 — Santiago, Caracas</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Retry on failure</label>
+                <select class="form-input"><option>3 retries (5 min delay)</option><option>5 retries (10 min delay)</option><option>No retry</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">CRON expression</label>
+                <input class="form-input" id="cron-out" value="0 9 * * *" readonly style="font-family:var(--font-mono);font-size:12px;">
+              </div>
+              <button class="btn btn-primary" onclick="toast('Schedule saved')">Save Schedule</button>
+            </div>
+            <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:14px;">
+              <div style="font-size:13px;font-weight:500;margin-bottom:10px;">Upcoming Runs</div>
+              <div id="upcoming-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PROXY -->
+      <div id="view-proxy" style="display:none;">
+        <div class="section-card">
+          <div class="section-header"><span class="section-title">Proxy & Anti-Blocking</span></div>
+          <div style="padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+            <div>
+              <div class="form-group"><label class="form-label">Proxy Mode</label>
+                <select class="form-input"><option>IP Rotation (Recommended)</option><option>Single Proxy</option><option>No Proxy</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">Proxy Region</label>
+                <select class="form-input">
+                  <option>Global (auto-select)</option><option>Asia Pacific</option><option>Europe</option>
+                  <option>North America</option><option>South America</option><option>Middle East & Africa</option>
+                </select>
+              </div>
+              <div class="form-group"><label class="form-label">Rate Limiting</label>
+                <select class="form-input"><option>2 req/sec (Safe)</option><option>5 req/sec (Moderate)</option><option>10 req/sec (Aggressive)</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">CAPTCHA Handling</label>
+                <select class="form-input"><option>Basic detection + pause</option><option>Skip & log</option><option>Disabled</option></select>
+              </div>
+              <div class="form-group"><label class="form-label">User-Agent Rotation</label>
+                <select class="form-input"><option>Enabled (random pool)</option><option>Custom UA string</option><option>Disabled</option></select>
+              </div>
+              <button class="btn btn-primary" onclick="toast('Settings saved')">Save Settings</button>
+            </div>
+            <div style="background:var(--color-background-secondary);border-radius:var(--border-radius-md);padding:14px;">
+              <div style="font-size:13px;font-weight:500;margin-bottom:10px;">Active Proxy Pool</div>
+              <div id="proxy-list"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- EXPORT -->
+      <div id="view-export" style="display:none;">
+        <div class="section-card">
+          <div class="section-header"><span class="section-title">Export & Data Cleaning</span></div>
+          <div style="padding:18px;display:grid;grid-template-columns:1fr 1fr;gap:20px;">
+            <div>
+              <div style="font-size:13px;font-weight:500;margin-bottom:12px;">Export Settings</div>
+              <div class="form-group"><label class="form-label">Format</label>
+                <div style="display:flex;gap:12px;">
+                  <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;"><input type="radio" name="efmt" checked> CSV</label>
+                  <label style="display:flex;align-items:center;gap=5px;font-size:13px;cursor:pointer;"><input type="radio" name="efmt"> Excel (.xlsx)</label>
+                  <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;"><input type="radio" name="efmt"> JSON</label>
+                </div>
+              </div>
+              <div class="form-group"><label class="form-label">Fields to Export</label>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:5px;font-size:12px;">
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> LinkedIn URL</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Company Name</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Contact Person</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Job Title</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Email</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Phone (with country code)</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Industry</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Location (City + Country)</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Website URL</label>
+                  <label style="display:flex;align-items:center;gap:5px;cursor:pointer;"><input type="checkbox" checked> Source</label>
+                </div>
+              </div>
+              <div class="form-group"><label class="form-label">Records</label>
+                <select class="form-input"><option>All records (12,540)</option><option>Selected only</option><option>Current filtered view</option></select>
+              </div>
+              <button class="btn btn-primary" onclick="toast('Export started — file ready shortly')">Export Now</button>
+            </div>
+            <div>
+              <div style="font-size:13px;font-weight:500;margin-bottom:12px;">Data Cleaning Rules</div>
+              <div style="display:flex;flex-direction:column;gap:8px;">
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox" checked> Remove duplicate records</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox" checked> Normalize email formats</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox" checked> Validate &amp; format phone numbers</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox" checked> Standardize country names (ISO 3166)</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox"> Trim whitespace from all fields</label>
+                <label style="display:flex;align-items:center;gap:8px;font-size:13px;cursor:pointer;background:var(--color-background-secondary);padding:9px 12px;border-radius:var(--border-radius-md);"><input type="checkbox"> Remove rows with empty emails</label>
+                <button class="btn" style="font-size:12px;" onclick="toast('Cleaning applied to 12,540 records')">Apply Cleaning Rules</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- NEW JOB MODAL -->
+  <div class="modal-bg" id="newJobModal">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">New Scraping Job</span>
+        <button class="icon-btn" onclick="closeModal('newJobModal')" style="font-size:18px;">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group"><label class="form-label">Job Name</label><input class="form-input" placeholder="e.g. EMEA Tech Leads 2025"></div>
+        <div class="form-group"><label class="form-label">Target URL</label><input class="form-input" placeholder="https://..."></div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Technique</label>
+            <select class="form-input"><option>HTML Parsing (Static)</option><option>JS Rendering (Dynamic)</option><option>API-based</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">Crawl Depth</label>
+            <select class="form-input"><option>1 — Single page</option><option>2 — Follow links</option><option>3 — Deep crawl</option></select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Selector Type</label>
+            <select class="form-input"><option>CSS Selector</option><option>XPath</option></select>
+          </div>
+          <div class="form-group"><label class="form-label">Schedule</label>
+            <select class="form-input"><option>Daily</option><option>Weekly</option><option>Monthly</option><option>Manual only</option></select>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Target Country / Region</label>
+          <select class="form-input" id="modal-country"></select>
+        </div>
+        <div class="form-group"><label class="form-label">Phone Country Code (default for extracted numbers)</label>
+          <div class="phone-input-wrap">
+            <select id="modal-phone-code"></select>
+            <input class="form-input" placeholder="Preview: +1 (555) 000-0000" readonly style="font-family:var(--font-mono);font-size:12px;">
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Field Mapping (JSON)</label>
+          <textarea class="form-input" rows="3" placeholder='{"linkedin_url":".profile-url","company":".org-name","email":".email","phone":".phone"}'></textarea>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" onclick="closeModal('newJobModal')">Cancel</button>
+        <button class="btn btn-primary" onclick="closeModal('newJobModal');toast('New job created')">Create Job</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- EXPORT MODAL -->
+  <div class="modal-bg" id="exportModal">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">Export Data</span>
+        <button class="icon-btn" onclick="closeModal('exportModal')" style="font-size:18px;">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group"><label class="form-label">Format</label>
+          <div style="display:flex;gap:14px;">
+            <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;"><input type="radio" name="mfmt" checked> CSV</label>
+            <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;"><input type="radio" name="mfmt"> Excel</label>
+            <label style="display:flex;align-items:center;gap:5px;font-size:13px;cursor:pointer;"><input type="radio" name="mfmt"> JSON</label>
+          </div>
+        </div>
+        <div class="form-group"><label class="form-label">Records</label>
+          <select class="form-input"><option>All records (12,540)</option><option>Selected only</option><option>Current filtered view</option></select>
+        </div>
+        <div class="form-group"><label class="form-label">Phone format</label>
+          <select class="form-input"><option>International (+XX XXX XXX XXXX)</option><option>E.164 (+XXXXXXXXXXXX)</option><option>National (local format)</option></select>
+        </div>
+        <div class="form-group"><label class="form-label">Storage Destination</label>
+          <select class="form-input"><option>Local download</option><option>Database (SQL)</option><option>Cloud Storage</option></select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" onclick="closeModal('exportModal')">Cancel</button>
+        <button class="btn btn-primary" onclick="closeModal('exportModal');toast('Export complete')">Export</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- CONFIG MODAL -->
+  <div class="modal-bg" id="configModal">
+    <div class="modal">
+      <div class="modal-header">
+        <span class="modal-title">Configure Job</span>
+        <button class="icon-btn" onclick="closeModal('configModal')" style="font-size:18px;">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="form-group"><label class="form-label">Target URL</label><input class="form-input" value="https://linkedin.com/jobs/search"></div>
+        <div class="form-row">
+          <div class="form-group"><label class="form-label">Technique</label><select class="form-input"><option selected>JS Rendering</option><option>HTML Parsing</option></select></div>
+          <div class="form-group"><label class="form-label">Crawl Depth</label><select class="form-input"><option>1</option><option selected>2</option><option>3</option></select></div>
+        </div>
+        <div class="form-group"><label class="form-label">Rate Limit (req/sec)</label><input class="form-input" value="2"></div>
+        <div class="form-group"><label class="form-label">Retry Attempts</label><input class="form-input" value="3"></div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn" onclick="closeModal('configModal')">Cancel</button>
+        <button class="btn btn-primary" onclick="closeModal('configModal');toast('Config saved')">Save</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast-el">
+    <span style="color:#4caf50;font-size:14px;">✓</span>
+    <span id="toast-msg">Done</span>
+  </div>
+</div>
+
+<script>
+const COUNTRIES = [
+  {name:"Afghanistan",code:"AF",dial:"+93",flag:"🇦🇫"},
+  {name:"Albania",code:"AL",dial:"+355",flag:"🇦🇱"},
+  {name:"Algeria",code:"DZ",dial:"+213",flag:"🇩🇿"},
+  {name:"Argentina",code:"AR",dial:"+54",flag:"🇦🇷"},
+  {name:"Australia",code:"AU",dial:"+61",flag:"🇦🇺"},
+  {name:"Austria",code:"AT",dial:"+43",flag:"🇦🇹"},
+  {name:"Bangladesh",code:"BD",dial:"+880",flag:"🇧🇩"},
+  {name:"Belgium",code:"BE",dial:"+32",flag:"🇧🇪"},
+  {name:"Brazil",code:"BR",dial:"+55",flag:"🇧🇷"},
+  {name:"Cambodia",code:"KH",dial:"+855",flag:"🇰🇭"},
+  {name:"Canada",code:"CA",dial:"+1",flag:"🇨🇦"},
+  {name:"Chile",code:"CL",dial:"+56",flag:"🇨🇱"},
+  {name:"China",code:"CN",dial:"+86",flag:"🇨🇳"},
+  {name:"Colombia",code:"CO",dial:"+57",flag:"🇨🇴"},
+  {name:"Croatia",code:"HR",dial:"+385",flag:"🇭🇷"},
+  {name:"Czech Republic",code:"CZ",dial:"+420",flag:"🇨🇿"},
+  {name:"Denmark",code:"DK",dial:"+45",flag:"🇩🇰"},
+  {name:"Egypt",code:"EG",dial:"+20",flag:"🇪🇬"},
+  {name:"Ethiopia",code:"ET",dial:"+251",flag:"🇪🇹"},
+  {name:"Finland",code:"FI",dial:"+358",flag:"🇫🇮"},
+  {name:"France",code:"FR",dial:"+33",flag:"🇫🇷"},
+  {name:"Germany",code:"DE",dial:"+49",flag:"🇩🇪"},
+  {name:"Ghana",code:"GH",dial:"+233",flag:"🇬🇭"},
+  {name:"Greece",code:"GR",dial:"+30",flag:"🇬🇷"},
+  {name:"Hong Kong",code:"HK",dial:"+852",flag:"🇭🇰"},
+  {name:"Hungary",code:"HU",dial:"+36",flag:"🇭🇺"},
+  {name:"India",code:"IN",dial:"+91",flag:"🇮🇳"},
+  {name:"Indonesia",code:"ID",dial:"+62",flag:"🇮🇩"},
+  {name:"Iran",code:"IR",dial:"+98",flag:"🇮🇷"},
+  {name:"Iraq",code:"IQ",dial:"+964",flag:"🇮🇶"},
+  {name:"Ireland",code:"IE",dial:"+353",flag:"🇮🇪"},
+  {name:"Israel",code:"IL",dial:"+972",flag:"🇮🇱"},
+  {name:"Italy",code:"IT",dial:"+39",flag:"🇮🇹"},
+  {name:"Japan",code:"JP",dial:"+81",flag:"🇯🇵"},
+  {name:"Jordan",code:"JO",dial:"+962",flag:"🇯🇴"},
+  {name:"Kenya",code:"KE",dial:"+254",flag:"🇰🇪"},
+  {name:"Kuwait",code:"KW",dial:"+965",flag:"🇰🇼"},
+  {name:"Malaysia",code:"MY",dial:"+60",flag:"🇲🇾"},
+  {name:"Mexico",code:"MX",dial:"+52",flag:"🇲🇽"},
+  {name:"Morocco",code:"MA",dial:"+212",flag:"🇲🇦"},
+  {name:"Myanmar",code:"MM",dial:"+95",flag:"🇲🇲"},
+  {name:"Netherlands",code:"NL",dial:"+31",flag:"🇳🇱"},
+  {name:"New Zealand",code:"NZ",dial:"+64",flag:"🇳🇿"},
+  {name:"Nigeria",code:"NG",dial:"+234",flag:"🇳🇬"},
+  {name:"Norway",code:"NO",dial:"+47",flag:"🇳🇴"},
+  {name:"Pakistan",code:"PK",dial:"+92",flag:"🇵🇰"},
+  {name:"Peru",code:"PE",dial:"+51",flag:"🇵🇪"},
+  {name:"Philippines",code:"PH",dial:"+63",flag:"🇵🇭"},
+  {name:"Poland",code:"PL",dial:"+48",flag:"🇵🇱"},
+  {name:"Portugal",code:"PT",dial:"+351",flag:"🇵🇹"},
+  {name:"Qatar",code:"QA",dial:"+974",flag:"🇶🇦"},
+  {name:"Romania",code:"RO",dial:"+40",flag:"🇷🇴"},
+  {name:"Russia",code:"RU",dial:"+7",flag:"🇷🇺"},
+  {name:"Saudi Arabia",code:"SA",dial:"+966",flag:"🇸🇦"},
+  {name:"Singapore",code:"SG",dial:"+65",flag:"🇸🇬"},
+  {name:"South Africa",code:"ZA",dial:"+27",flag:"🇿🇦"},
+  {name:"South Korea",code:"KR",dial:"+82",flag:"🇰🇷"},
+  {name:"Spain",code:"ES",dial:"+34",flag:"🇪🇸"},
+  {name:"Sri Lanka",code:"LK",dial:"+94",flag:"🇱🇰"},
+  {name:"Sweden",code:"SE",dial:"+46",flag:"🇸🇪"},
+  {name:"Switzerland",code:"CH",dial:"+41",flag:"🇨🇭"},
+  {name:"Taiwan",code:"TW",dial:"+886",flag:"🇹🇼"},
+  {name:"Tanzania",code:"TZ",dial:"+255",flag:"🇹🇿"},
+  {name:"Thailand",code:"TH",dial:"+66",flag:"🇹🇭"},
+  {name:"Turkey",code:"TR",dial:"+90",flag:"🇹🇷"},
+  {name:"UAE",code:"AE",dial:"+971",flag:"🇦🇪"},
+  {name:"Uganda",code:"UG",dial:"+256",flag:"🇺🇬"},
+  {name:"Ukraine",code:"UA",dial:"+380",flag:"🇺🇦"},
+  {name:"United Kingdom",code:"GB",dial:"+44",flag:"🇬🇧"},
+  {name:"United States",code:"US",dial:"+1",flag:"🇺🇸"},
+  {name:"Venezuela",code:"VE",dial:"+58",flag:"🇻🇪"},
+  {name:"Vietnam",code:"VN",dial:"+84",flag:"🇻🇳"},
+  {name:"Zimbabwe",code:"ZW",dial:"+263",flag:"🇿🇼"},
+];
+
+const sampleData = [
+  {li:"linkedin.com/in/ana-reyes",co:"TechCorp",cp:"Ana Reyes",jt:"CTO",em:"ana@techcorp.ph",ph:"+63",num:"917 123 4567",ind:"Technology",city:"Makati",ctry:"Philippines",web:"techcorp.ph",src:"LinkedIn"},
+  {li:"linkedin.com/in/jose-santos",co:"FinServe Asia",cp:"Jose Santos",jt:"VP Finance",em:"jose@finserve.sg",ph:"+65",num:"8123 4567",ind:"Finance",city:"Singapore",ctry:"Singapore",web:"finserve.sg",src:"Company Website"},
+  {li:"linkedin.com/in/maria-delacruz",co:"HealthHub Inc",cp:"Maria Dela Cruz",jt:"CEO",em:"m.delacruz@healthhub.au",ph:"+61",num:"412 345 678",ind:"Healthcare",city:"Sydney",ctry:"Australia",web:"healthhub.com.au",src:"Industry Portal"},
+  {li:"linkedin.com/in/james-wilson",co:"BrandMax",cp:"James Wilson",jt:"CMO",em:"james@brandmax.co.uk",ph:"+44",num:"7700 900 123",ind:"Marketing",city:"London",ctry:"United Kingdom",web:"brandmax.co.uk",src:"LinkedIn"},
+  {li:"linkedin.com/in/lisa-tan",co:"ConsultGroup DE",cp:"Lisa Tan",jt:"Director",em:"lisa@consultgroup.de",ph:"+49",num:"30 12345 678",ind:"Consulting",city:"Berlin",ctry:"Germany",web:"consultgroup.de",src:"Job Board"},
+  {li:"linkedin.com/in/ryan-garcia",co:"RetailEdge US",cp:"Ryan Garcia",jt:"COO",em:"ryan@retailedge.com",ph:"+1",num:"415 555 0172",ind:"Retail",city:"San Francisco",ctry:"United States",web:"retailedge.com",src:"Company Website"},
+  {li:"linkedin.com/in/sarah-lim",co:"DataPivot SG",cp:"Sarah Lim",jt:"Head of Data",em:"sarah@datapivot.io",ph:"+65",num:"9123 4567",ind:"Technology",city:"Singapore",ctry:"Singapore",web:"datapivot.io",src:"LinkedIn"},
+  {li:"linkedin.com/in/yuki-tanaka",co:"TechJapan Co",cp:"Yuki Tanaka",jt:"Product Lead",em:"yuki@techjapan.jp",ph:"+81",num:"3-1234-5678",ind:"Technology",city:"Tokyo",ctry:"Japan",web:"techjapan.jp",src:"Industry Portal"},
+  {li:"linkedin.com/in/priya-sharma",co:"IndiaTech",cp:"Priya Sharma",jt:"CTO",em:"priya@indiatech.in",ph:"+91",num:"98765 43210",ind:"Technology",city:"Bangalore",ctry:"India",web:"indiatech.in",src:"LinkedIn"},
+  {li:"linkedin.com/in/ahmed-hassan",co:"GulfBiz",cp:"Ahmed Hassan",jt:"MD",em:"ahmed@gulfbiz.ae",ph:"+971",num:"50 123 4567",ind:"Finance",city:"Dubai",ctry:"UAE",web:"gulfbiz.ae",src:"Company Website"},
+  {li:"linkedin.com/in/sofia-martinez",co:"LatamConsult",cp:"Sofia Martinez",jt:"CEO",em:"sofia@latamconsult.mx",ph:"+52",num:"55 1234 5678",ind:"Consulting",city:"Mexico City",ctry:"Mexico",web:"latamconsult.mx",src:"Job Board"},
+  {li:"linkedin.com/in/chen-wei",co:"SinoTech Ltd",cp:"Chen Wei",jt:"CIO",em:"chen@sinotech.cn",ph:"+86",num:"10 8765 4321",ind:"Technology",city:"Beijing",ctry:"China",web:"sinotech.cn",src:"Industry Portal"},
+  {li:"linkedin.com/in/oluwaseun-adeyemi",co:"NaijaFintech",cp:"Oluwaseun Adeyemi",jt:"CFO",em:"seun@naijafintech.ng",ph:"+234",num:"803 123 4567",ind:"Finance",city:"Lagos",ctry:"Nigeria",web:"naijafintech.ng",src:"LinkedIn"},
+  {li:"linkedin.com/in/amara-diallo",co:"AfriSolutions",cp:"Amara Diallo",jt:"Operations",em:"amara@afrisolutions.ke",ph:"+254",num:"712 345 678",ind:"Logistics",city:"Nairobi",ctry:"Kenya",web:"afrisolutions.ke",src:"Company Website"},
+  {li:"linkedin.com/in/elena-popescu",co:"EuroRetail",cp:"Elena Popescu",jt:"HR Director",em:"elena@euroretail.ro",ph:"+40",num:"721 234 567",ind:"Retail",city:"Bucharest",ctry:"Romania",web:"euroretail.ro",src:"Job Board"},
+  {li:"linkedin.com/in/lars-nielsen",co:"NordTech",cp:"Lars Nielsen",jt:"VP Engineering",em:"lars@nordtech.dk",ph:"+45",num:"2012 3456",ind:"Technology",city:"Copenhagen",ctry:"Denmark",web:"nordtech.dk",src:"LinkedIn"},
+  {li:"linkedin.com/in/fatima-ali",co:"PakLogistics",cp:"Fatima Ali",jt:"GM",em:"fatima@paklogistics.pk",ph:"+92",num:"301 2345678",ind:"Logistics",city:"Karachi",ctry:"Pakistan",web:"paklogistics.pk",src:"Industry Portal"},
+  {li:"linkedin.com/in/carlos-silva",co:"BrazilTech",cp:"Carlos Silva",jt:"CTO",em:"carlos@braziltech.com.br",ph:"+55",num:"11 91234-5678",ind:"Technology",city:"São Paulo",ctry:"Brazil",web:"braziltech.com.br",src:"LinkedIn"},
+  {li:"linkedin.com/in/nadia-petrov",co:"RussiaConsult",cp:"Nadia Petrov",jt:"Director",em:"nadia@russiaconsult.ru",ph:"+7",num:"495 123-45-67",ind:"Consulting",city:"Moscow",ctry:"Russia",web:"russiaconsult.ru",src:"Company Website"},
+  {li:"linkedin.com/in/kwame-asante",co:"GhanaHealth",cp:"Kwame Asante",jt:"CEO",em:"kwame@ghanahealth.gh",ph:"+233",num:"24 123 4567",ind:"Healthcare",city:"Accra",ctry:"Ghana",web:"ghanahealth.gh",src:"Job Board"},
+];
+
+const srcColors={LinkedIn:"tag-blue","Company Website":"tag-teal","Industry Portal":"tag-purple","Job Board":"tag-amber"};
+const indColors={Technology:"tag-blue",Finance:"tag-teal",Healthcare:"tag-green",Marketing:"tag-coral",Consulting:"tag-amber",Retail:"tag-purple",Manufacturing:"tag-gray",Education:"tag-pink",Logistics:"tag-amber"};
+
+let filteredData=[...sampleData];
+let currentPage=1;
+
+function getFlag(dial){
+  const c=COUNTRIES.find(x=>x.dial===dial);
+  return c?c.flag:'';
+}
+
+function renderTable(data,page){
+  const size=parseInt(document.getElementById('page-size').value)||15;
+  const start=(page-1)*size;
+  const slice=data.slice(start,start+size);
+  document.getElementById('data-tbody').innerHTML=slice.map(r=>`
+    <tr>
+      <td><input type="checkbox" class="chk row-chk"></td>
+      <td><a class="td-link" href="#" onclick="return false">${r.li}</a></td>
+      <td style="font-weight:500;font-size:12px;">${r.co}</td>
+      <td style="font-size:12px;">${r.cp}</td>
+      <td><span class="tag ${indColors[r.ind]||'tag-blue'}" style="font-size:10px;">${r.jt}</span></td>
+      <td><a class="td-link" href="mailto:${r.em}">${r.em}</a></td>
+      <td>
+        <div class="phone-cell">
+          <span class="flag">${getFlag(r.ph)}</span>
+          <span style="font-family:var(--font-mono);font-size:11px;color:var(--color-text-info);">${r.ph}</span>
+          <span style="font-size:12px;">${r.num}</span>
+        </div>
+      </td>
+      <td><span class="tag ${indColors[r.ind]||'tag-blue'}">${r.ind}</span></td>
+      <td class="loc-cell">${r.city}, ${r.ctry}</td>
+      <td><a class="td-link" href="#" onclick="return false">${r.web}</a></td>
+      <td><span class="tag ${srcColors[r.src]||'tag-blue'}">${r.src}</span></td>
+      <td>
+        <div class="actions">
+          <button class="icon-btn" title="Edit" onclick="toast('Record opened for editing')">✎</button>
+          <button class="icon-btn" title="Delete" onclick="this.closest('tr').remove();toast('Record deleted')">✕</button>
+        </div>
+      </td>
+    </tr>`).join('');
+  const total=data.length;
+  const end=Math.min(start+size,total);
+  document.getElementById('pg-info').textContent=`Showing ${start+1}–${end} of ${total.toLocaleString()}`;
+  renderPagination(data,page,size);
+}
+
+function renderPagination(data,page,size){
+  const total=Math.ceil(data.length/size);
+  const btns=document.getElementById('pg-btns');
+  let pages=[];
+  if(total<=7){for(let i=1;i<=total;i++)pages.push(i);}
+  else{
+    if(page<=4)pages=[1,2,3,4,5,'...',total];
+    else if(page>=total-3)pages=[1,'...',total-4,total-3,total-2,total-1,total];
+    else pages=[1,'...',page-1,page,page+1,'...',total];
+  }
+  btns.innerHTML=pages.map(p=>p==='...'
+    ?`<button class="pg-btn" disabled>...</button>`
+    :`<button class="pg-btn ${p===page?'active-pg':''}" onclick="goPage(${p})">${p}</button>`
+  ).join('');
+}
+
+function goPage(p){currentPage=p;renderTable(filteredData,p);}
+function filterTable(){
+  const q=(document.getElementById('search-input').value||'').toLowerCase();
+  const ind=document.getElementById('filter-industry').value;
+  const src=document.getElementById('filter-source').value;
+  const ctr=document.getElementById('filter-country').value;
+  filteredData=sampleData.filter(r=>{
+    const str=JSON.stringify(r).toLowerCase();
+    return(!q||str.includes(q))&&(!ind||r.ind===ind)&&(!src||r.src===src)&&(!ctr||r.ctry===ctr);
+  });
+  currentPage=1;
+  renderTable(filteredData,1);
+}
+
+function toggleAll(cb){document.querySelectorAll('.row-chk').forEach(c=>c.checked=cb.checked);}
+function deleteSelected(){document.querySelectorAll('.row-chk:checked').forEach(c=>c.closest('tr').remove());toast('Selected records deleted');}
+
+function renderPreview(){
+  document.getElementById('preview-tbody').innerHTML=sampleData.slice(0,6).map(r=>`
+    <tr>
+      <td style="font-weight:500;font-size:12px;">${r.co}</td>
+      <td style="font-size:12px;">${r.cp}</td>
+      <td><span class="tag ${indColors[r.ind]||'tag-blue'}" style="font-size:10px;">${r.jt}</span></td>
+      <td><a class="td-link" href="#">${r.em}</a></td>
+      <td><div class="phone-cell"><span class="flag">${getFlag(r.ph)}</span><span style="font-family:var(--font-mono);font-size:11px;color:var(--color-text-info);">${r.ph}</span><span style="font-size:11px;">${r.num}</span></div></td>
+      <td class="loc-cell">${r.city}, ${r.ctry}</td>
+      <td><span class="tag ${srcColors[r.src]||'tag-blue'}">${r.src}</span></td>
+    </tr>`).join('');
+}
+
+function populateCountryDropdowns(){
+  const fc=document.getElementById('filter-country');
+  COUNTRIES.forEach(c=>{
+    const o=document.createElement('option');
+    o.value=c.name;o.textContent=c.flag+' '+c.name;
+    fc.appendChild(o);
+  });
+  const mc=document.getElementById('modal-country');
+  const mpc=document.getElementById('modal-phone-code');
+  COUNTRIES.forEach(c=>{
+    const o1=document.createElement('option');
+    o1.value=c.code;o1.textContent=c.flag+' '+c.name;
+    mc.appendChild(o1);
+    const o2=document.createElement('option');
+    o2.value=c.dial;o2.textContent=c.flag+' '+c.name+' ('+c.dial+')';
+    mpc.appendChild(o2);
+  });
+}
+
+function renderUpcoming(){
+  const el=document.getElementById('upcoming-list');
+  if(!el)return;
+  el.innerHTML=[
+    {name:'LinkedIn Global Lead Extractor',time:'Tomorrow 09:00 UTC',tag:'tag-blue'},
+    {name:'APAC Company Directory',time:'Mon 09:00 UTC+8',tag:'tag-amber'},
+    {name:'EMEA Industry Portal',time:'Every 6 hours UTC+1',tag:'tag-teal'},
+  ].map(i=>`<div style="display:flex;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:0.5px solid var(--color-border-tertiary);">
+    <div><div style="font-size:12px;font-weight:500;">${i.name}</div><div style="font-size:11px;color:var(--color-text-secondary);">${i.time}</div></div>
+    <span class="tag ${i.tag}">Scheduled</span></div>`).join('');
+}
+
+function renderProxies(){
+  const el=document.getElementById('proxy-list');
+  if(!el)return;
+  el.innerHTML=[
+    {flag:'🇸🇬',ip:'103.21.58.x',loc:'Singapore',ms:'42ms',dot:'dot-green'},
+    {flag:'🇯🇵',ip:'45.77.189.x',loc:'Japan',ms:'67ms',dot:'dot-green'},
+    {flag:'🇳🇱',ip:'194.165.x.x',loc:'Netherlands',ms:'88ms',dot:'dot-green'},
+    {flag:'🇺🇸',ip:'12.34.56.x',loc:'United States',ms:'110ms',dot:'dot-amber'},
+    {flag:'🇩🇪',ip:'89.23.x.x',loc:'Germany',ms:'95ms',dot:'dot-green'},
+  ].map(p=>`<div style="display:flex;align-items:center;justify-content:space-between;padding:7px 0;border-bottom:0.5px solid var(--color-border-tertiary);">
+    <div style="display:flex;align-items:center;gap:8px;">
+      <span class="status-dot ${p.dot}"></span>
+      <span style="font-size:16px;">${p.flag}</span>
+      <div><div style="font-size:12px;font-weight:500;font-family:var(--font-mono);">${p.ip}</div>
+      <div style="font-size:11px;color:var(--color-text-secondary);">${p.loc} · ${p.ms}</div></div>
+    </div>
+    <button class="icon-btn" onclick="toast('Proxy removed')">✕</button></div>`).join('');
+}
+
+function updateCron(){
+  const f=document.getElementById('freq-sel').value;
+  document.getElementById('cron-out').value={Daily:'0 9 * * *',Weekly:'0 9 * * 1',Monthly:'0 9 1 * *','Custom CRON':'*/30 * * * *'}[f]||'0 9 * * *';
+}
+
+const views=['dashboard','data','scraper','schedule','proxy','export'];
+const titles={dashboard:'Dashboard',data:'Extracted Data',scraper:'Scraper Jobs',schedule:'Scheduler',proxy:'Proxy & Anti-Block',export:'Export Data'};
+const badges={dashboard:'Live',data:'12,540 records',scraper:'3 active',schedule:'2 queued',proxy:'IP Rotation ON',export:'Ready'};
+
+function navigate(v,el){
+  views.forEach(id=>{const e=document.getElementById('view-'+id);if(e)e.style.display=v===id?'':'none';});
+  document.querySelectorAll('.nav-item').forEach(n=>n.classList.remove('active'));
+  if(el)el.classList.add('active');
+  document.getElementById('page-title').textContent=titles[v]||v;
+  document.getElementById('page-badge').textContent=badges[v]||'';
+  if(v==='data'){renderTable(filteredData,currentPage);}
+  if(v==='schedule')renderUpcoming();
+  if(v==='proxy')renderProxies();
+}
+
+function switchTab(id,el){
+  const sc=el.closest('.section-card');
+  sc.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));
+  sc.querySelectorAll('.tab-panel').forEach(p=>p.classList.remove('active'));
+  el.classList.add('active');
+  const panel=document.getElementById('panel-'+id);
+  if(panel)panel.classList.add('active');
+}
+
+function openModal(id){document.getElementById(id).classList.add('open');}
+function closeModal(id){document.getElementById(id).classList.remove('open');}
+document.querySelectorAll('.modal-bg').forEach(m=>m.addEventListener('click',function(e){if(e.target===this)this.classList.remove('open');}));
+
+let toastT;
+function toast(msg){
+  const el=document.getElementById('toast-el');
+  document.getElementById('toast-msg').textContent=msg;
+  el.classList.add('show');
+  clearTimeout(toastT);
+  toastT=setTimeout(()=>el.classList.remove('show'),2800);
+}
+
+function sortBy(key){
+  filteredData.sort((a,b)=>{
+    const av=a[key]||'',bv=b[key]||'';
+    return av.localeCompare(bv);
+  });
+  renderTable(filteredData,1);
+}
+
+populateCountryDropdowns();
+renderPreview();
+renderTable(filteredData,1);
+</script>
+

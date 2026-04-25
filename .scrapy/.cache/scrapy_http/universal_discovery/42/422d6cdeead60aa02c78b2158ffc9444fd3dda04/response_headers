@@ -1,0 +1,19 @@
+Content-Length: 0
+Content-Type: text/html; charset=UTF-8
+Date: Wed, 22 Apr 2026 09:55:16 GMT
+Vary: Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+Location: https://aeroleads.com/uploads?source=manually
+Cache-Control: no-cache
+X-Request-Id: beb162f8-1eaf-4def-a043-4876389b1e00
+X-Runtime: 0.002538
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+X-Cache: Miss from cloudfront
+Via: 1.1 3eafd911617df6700f1357b2dcc7380c.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: W63gP4UCC2Ls83B-KdeDR9WCfcLKJLAlRslRDL21id2Q2B0fK-62Ug==
+X-Xss-Protection: 1; mode=block
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+X-Content-Type-Options: nosniff

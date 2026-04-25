@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:13 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/extended-stays/
+Set-Cookie: PHPSESSID=unupp74oje5mva8sn8tmsmcih0; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:13 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=195
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=l2a6xtc16jZAHNMhj4Vx37UugYyejQYZeOkg8S3w9SqMJxX0i85iFFKDXFA%2Fy%2BwAJEmp0RxiNZvD1pGnNvJJYIexNNjSPjfyy3qbAS17aYRXxwe0wggYb9u9g1L4IsGRBmQGfHEd"}]}
+Cf-Ray: 9f024212997a85c1-HKG
+Alt-Svc: h3=":443"; ma=86400

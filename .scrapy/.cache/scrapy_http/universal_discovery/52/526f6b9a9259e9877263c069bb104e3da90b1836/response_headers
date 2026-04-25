@@ -1,0 +1,24 @@
+Content-Type: text/html; charset=utf-8
+Date: Wed, 22 Apr 2026 05:38:07 GMT
+Strict-Transport-Security: max-age=63072000; includeSubDomains
+Vary: Accept-Encoding, Origin
+Vary: Origin
+Server: nginx/1.18.0 (Ubuntu)
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 0
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: strict-origin-when-cross-origin
+Link: </vite/assets/bootstrap-light-C6QUiObW.css>; rel=preload; as=style; nopush,</vite/assets/bootstrap-dark-Ctj2eKBJ.css>; rel=preload; as=style; nopush,</assets/home2022_layout-2621da2ad74c2a9618d27d8203e6055348c86cab7b41ca5dd9a08a6a9eb80994.css>; rel=preload; as=style; nopush,</assets/home2022_layout-5fb29a8e970355522bb1c2c1505c9345966f3b5fef6a8b5716b79c7e9c0b740e.js>; rel=preload; as=script; nopush,</vite/assets/application-D03LH64f.js>; rel=modulepreload; as=script; crossorigin=anonymous; nopush,</vite/assets/application-BXktGTJ8.css>; rel=preload; as=style; nopush
+Etag: W/"4013141f77464468bfb28bb8b3a04f33"
+Cache-Control: max-age=0, private, must-revalidate
+Set-Cookie: ahoy_visitor=af008f8a-b5f1-4807-8cd8-5d978485792a; path=/; expires=Sat, 22 Apr 2028 05:38:07 GMT; SameSite=Lax; secure
+Set-Cookie: ahoy_visit=5299d040-7fee-4e68-b520-87464f622d42; path=/; expires=Wed, 22 Apr 2026 09:38:07 GMT; SameSite=Lax; secure
+Set-Cookie: _lead_session=NgWOPNgJkKHCmyBf4UbrBhVIlfDEZ7QcsViASIl65yHXRTSX3dglPLeTQZhGckfWH6x6n0JYlh51z%2BzIS1VdFWq3s8bwPZIBZ1%2Fy%2F5PdrTy3UV4oeaJAw48nWfq%2FONh5KvKsBr7pBiBdw%2FB1wb9FRwdx8zhtimlP9XpHCg5T1mINoyHvAyDbB9PQUQHmkr%2FqfD4iJtH7wCV9fxRev5%2F6ZCBJJvFRniWnbpAaNjFjJmDP2ymA5DhXga4U5zd40lSMdUTYxG%2FiZ1%2BFp1zVnQIeLT7nOpsgBzh4%2BTosFxfRb0p9B1NzE%2BrEiyaEvg%3D%3D--90CluG3N1jhNNyLR--M4lG1abvVZjG2sKXuLmVRQ%3D%3D; domain=aeroleads.com; path=/; expires=Mon, 22 Apr 2126 05:38:07 GMT; secure; HttpOnly; SameSite=Lax
+X-Request-Id: 1529786f-db30-42f1-a96c-b3a4a816e4ab
+X-Runtime: 0.015678
+Content-Encoding: gzip
+X-Cache: Miss from cloudfront
+Via: 1.1 30b0ca44f1f0faaf5ba749514cafa730.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: MNL51-P2
+X-Amz-Cf-Id: pNg78IRX12PNsk8m3ssnZEnmtoRCh-1-zXHD7T7dXRgqspX7HviD1A==

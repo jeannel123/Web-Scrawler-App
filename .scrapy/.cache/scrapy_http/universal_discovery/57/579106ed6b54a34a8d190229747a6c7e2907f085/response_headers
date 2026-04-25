@@ -1,0 +1,10 @@
+Content-Length: 0
+Date: Wed, 22 Apr 2026 07:20:38 GMT
+Location: https://builtincharlotte.com/jobs/dev-engineering/front-end
+Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+Vary: accept-encoding
+Set-Cookie: __cf_bm=QL.7TfUXuMyUiAt4LJ39dOq2svKeRArcESlCa_yP2Kc-1776842438.6061604-1.0.1.1-t4TBd8qDBgM4b6grX1JqMmWVQkOUYjKZPf6X5Yt7P0nvux3F4Q_t3D4P2bH0qF1YK8NW.MbEGB1F5uHPPF8rk35Ka.Oes5lWXaV0eyCq848JY48qMk3C8kSSVWAxx8XQ; HttpOnly; Secure; Path=/; Domain=builtin.com; Expires=Wed, 22 Apr 2026 07:50:38 GMT
+Server-Timing: cfEdge;dur=9,cfOrigin;dur=0
+Server: cloudflare
+Cf-Ray: 9f02ddf94c52f908-SIN
+Alt-Svc: h3=":443"; ma=86400

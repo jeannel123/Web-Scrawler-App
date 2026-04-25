@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:53 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/amileka-luxury-25-acre-estate-with-pool/
+Set-Cookie: PHPSESSID=cp8qrc1ql033ukoat5p9s6rv4v; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:53 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=2,cfOrigin;dur=203
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=IsJXSMVrdohRTc7HZT7ySmZhrQX95rrWwY9TFZRBbECR3E0QYEN9X%2BoiXRN3OcAsxcQFhY6LxFaepJxqdz7M00Ulzdwk%2Feh5EJQ%2BBVAqMRLtUwBo%2B%2FKqdn2EWw06uKxxAonHt6pY"}]}
+Cf-Ray: 9f02430cd81185c1-HKG
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Scraper - Extracted Data Dashboard</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 20px;
+            color: #333;
+        }
+
+        .dashboard-container {
+            background: #ffffff;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08), 0 2px 8px rgba(0, 0, 0, 0.04);
+            padding: 32px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        /* Header Section */
+        .dashboard-header {
+            margin-bottom: 28px;
+        }
+
+        .dashboard-title {
+            font-size: 28px;
+            font-weight: 700;
+            color: #1a1a1a;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .dashboard-title::before {
+            content: '';
+            width: 4px;
+            height: 28px;
+            background: linear-gradient(180deg, #4CAF50, #45a049);
+            border-radius: 2px;
+        }
+
+        /* Control Bar */
+        .control-bar {
+            display: flex;
+            gap: 16px;
+            align-items: center;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            padding: 20px;
+            background: #f8f9fb;
+            border-radius: 12px;
+            border: 1px solid #e8eef7;
+        }
+
+        .search-container {
+            flex: 1;
+            min-width: 250px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            background: white;
+            padding: 10px 16px;
+            border-radius: 10px;
+            border: 1.5px solid #e0e6f2;
+            transition: all 0.3s ease;
+        }
+
+        .search-container:focus-within {
+            border-color: #4CAF50;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+        }
+
+        .search-icon {
+            color: #999;
+            font-size: 16px;
+        }
+
+        .search-input {
+            border: none;
+            outline: none;
+            font-size: 14px;
+            width: 100%;
+            color: #333;
+            background: transparent;
+        }
+
+        .search-input::placeholder {
+            color: #bbb;
+        }
+
+        /* Filter Section */
+        .filter-group {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .dropdown-wrapper {
+            position: relative;
+        }
+
+        .dropdown-select {
+            padding: 10px 16px;
+            border: 1.5px solid #e0e6f2;
+            border-radius: 10px;
+            background: white;
+            font-size: 13px;
+            color: #555;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s ease;
+            appearance: none;
+            padding-right: 32px;
+            min-width: 140px;
+        }
+
+        .dropdown-select:hover {
+            border-color: #4CAF50;
+            background: #f9fff8;
+        }
+
+        .dropdown-select:focus {
+            outline: none;
+            border-color: #4CAF50;
+            box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+        }
+
+        .dropdown-wrapper::after {
+            content: '▼';
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 10px;
+            color: #999;
+            pointer-events: none;
+        }
+
+        /* Action Buttons */
+        .action-buttons {
+            display: flex;
+            gap: 10px;
+            margin-left: auto;
+        }
+
+        .btn {
+            padding: 10px 18px;
+            border-radius: 10px;
+            border: 1.5px solid #e0e6f2;
+            background: white;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .btn:hover {
+            border-color: #999;
+            background: #f5f5f5;
+            transform: translateY(-1px);
+        }
+
+        .btn-delete {
+            color: #d32f2f;
+            border-color: #ffcdd2;
+            background: #ffebee;
+        }
+
+        .btn-delete:hover {
+            background: #ffcdd2;
+            border-color: #d32f2f;
+        }
+
+        .btn-dedup {
+            color: #1565c0;
+            border-color: #bbdefb;
+            background: #e3f2fd;
+        }
+
+        .btn-dedup:hover {
+            background: #bbdefb;
+            border-color: #1565c0;
+        }
+
+        /* Table Section */
+        .table-wrapper {
+            overflow-x: hidden;
+            border-radius: 12px;
+            border: 1px solid #e8eef7;
+            background: white;
+        }
+
+        html {
+            overflow-y: scroll;
+        }
+        ::-webkit-scrollbar {
+            width: 12px;
+            height: 12px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #c1c1c1;
+            border-radius: 6px;
+            border: 3px solid #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #a8a8a8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            min-width: 1200px;
+        }
+
+        thead {
+            background: linear-gradient(90deg, #f8f9fb 0%, #f0f1f7 100%);
+            border-bottom: 2px solid #e0e6f2;
+        }
+
+        th {
+            padding: 16px 18px;
+            text-align: left;
+            font-size: 13px;
+            font-weight: 700;
+            color: #555;
+            letter-spacing: 0.3px;
+            white-space: nowrap;
+        }
+
+        tbody tr {
+            border-bottom: 1px solid #f0f0f0;
+            transition: all 0.2s ease;
+        }
+
+        tbody tr:hover {
+            background: #f8fafc;
+        }
+
+        tbody tr:last-child {
+            border-bottom: none;
+        }
+
+        td {
+            padding: 16px 18px;
+            font-size: 13px;
+            color: #666;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        /* Placeholder cells */
+        td {
+            background: linear-gradient(90deg, #f9f9f9 0%, #f5f5f5 100%);
+            height: 45px;
+            animation: shimmer 2s infinite;
+        }
+
+        @keyframes shimmer {
+            0% {
+                opacity: 1;
+            }
+            50% {
+                opacity: 0.7;
+            }
+            100% {
+                opacity: 1;
+            }
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1024px) {
+            .dashboard-container {
+                padding: 24px;
+            }
+
+            .control-bar {
+                gap: 12px;
+            }
+
+            .dropdown-select {
+                min-width: 120px;
+                font-size: 12px;
+            }
+
+            .action-buttons {
+                margin-left: 0;
+                width: 100%;
+                margin-top: 12px;
+            }
+
+            .btn {
+                flex: 1;
+            }
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 12px;
+            }
+
+            .dashboard-container {
+                padding: 20px;
+                border-radius: 16px;
+            }
+
+            .dashboard-title {
+                font-size: 22px;
+            }
+
+            .control-bar {
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .search-container {
+                min-width: 100%;
+            }
+
+            .filter-group {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .dropdown-select {
+                width: 100%;
+                min-width: unset;
+            }
+
+            .action-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            th, td {
+                padding: 12px 12px;
+                font-size: 12px;
+            }
+        }
+
+        /* Data Quality Indicators */
+        .data-status {
+            margin-top: 20px;
+            padding: 16px;
+            background: #f0f7f0;
+            border-left: 4px solid #4CAF50;
+            border-radius: 8px;
+            font-size: 13px;
+            color: #2e7d32;
+        }
+
+        .data-count {
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body>
+    <div class="dashboard-container">
+        <!-- Header -->
+        <div class="dashboard-header">
+            <h1 class="dashboard-title">EXTRACTED DATA</h1>
+        </div>
+
+        <!-- Control Bar -->
+        <div class="control-bar">
+            <!-- Search Input -->
+            <div class="search-container">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" placeholder="Search by Name, Company, or Email...">
+            </div>
+
+            <!-- Filters -->
+            <div class="filter-group">
+                <div class="dropdown-wrapper">
+                    <select class="dropdown-select">
+                        <option>All Countries</option>
+                        <option>United States</option>
+                        <option>Canada</option>
+                        <option>United Kingdom</option>
+                        <option>Australia</option>
+                        <option>India</option>
+                    </select>
+                </div>
+
+                <div class="dropdown-wrapper">
+                    <select class="dropdown-select">
+                        <option>All Industries</option>
+                        <option>Technology</option>
+                        <option>Finance</option>
+                        <option>Healthcare</option>
+                        <option>Manufacturing</option>
+                        <option>Retail</option>
+                    </select>
+                </div>
+
+                <div class="dropdown-wrapper">
+                    <select class="dropdown-select">
+                        <option>All Sources</option>
+                        <option>LinkedIn</option>
+                        <option>Business Directory</option>
+                        <option>Web Crawl</option>
+                        <option>Manual Import</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="action-buttons">
+                <button class="btn btn-delete">Delete Selected</button>
+                <button class="btn btn-dedup">De-duplicate</button>
+            </div>
+        </div>
+
+        <!-- Data Table -->
+        <div class="table-wrapper">
+            <table>
+                <thead>
+                    <tr>
+                        <th style="width: 12%;">LinkedIn URL</th>
+                        <th style="width: 14%;">Company Name</th>
+                        <th style="width: 13%;">Contact Person</th>
+                        <th style="width: 12%;">Job Title</th>
+                        <th style="width: 15%;">Email</th>
+                        <th style="width: 12%;">Phone Number</th>
+                        <th style="width: 11%;">Industry</th>
+                        <th style="width: 11%;">Location</th>
+                        <th style="width: 13%;">Website URL</th>
+                        <th style="width: 11%;">Source</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Empty Placeholder Rows -->
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Status Information -->
+        <div class="data-status">
+            <span class="data-count">0 records</span> extracted • Ready for data import
+        </div>
+    </div>
+</body>
+</html>

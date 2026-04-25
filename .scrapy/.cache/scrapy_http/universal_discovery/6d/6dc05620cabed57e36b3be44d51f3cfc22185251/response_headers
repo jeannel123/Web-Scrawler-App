@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:38 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/hunter-region/
+Set-Cookie: PHPSESSID=5eb1fj6ib8dmjlp70uvkuahpt4; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:38 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=198
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=FOKCdswCkvkYpb3dQCYJ%2FIUnSDqNP6acVvlzdmUeHP2gzVxWhxKcyE2FLqjBUJ65o5p4ee1z7pyNzRt7nHFZVzVCYNp915tC%2F4mhSVFHx5Y%2Be1aDeX3rhkXvWN9kzm0%2Bcrk1Umvd"}]}
+Cf-Ray: 9f0242b158720717-HKG
+Alt-Svc: h3=":443"; ma=86400

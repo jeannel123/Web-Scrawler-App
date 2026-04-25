@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:16 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/gold-coast/
+Set-Cookie: PHPSESSID=hn0lp7fjt8m4chbou9ni6oh1o9; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:16 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=195
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=E%2FAA3FFt27ZmrsWeUpWcXNoZl8fVqGCPNF0vsoSze6zyo9mx0ju103zkgkKT%2FNC0uC0uox9B329lgX4m7zlof%2Fjs91C2%2FXucSkKkR%2BshCPVvNeq8xyzSxVjM5I0kbNulmzokCavi"}]}
+Cf-Ray: 9f02422aaf1085c1-HKG
+Alt-Svc: h3=":443"; ma=86400

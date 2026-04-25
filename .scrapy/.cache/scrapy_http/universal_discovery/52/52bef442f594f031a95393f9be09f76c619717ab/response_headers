@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:40 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/byron-bay-surrounds/
+Set-Cookie: PHPSESSID=ilf110g1gdrra7jctckhhkgv67; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:40 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=153
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=D9Bn0%2BZOvotab9q6RtL%2FoyWInxTMJb7PL4T4ujdiUlygGsn6GwPHZwiJFTm9Fcdd0rS7mGtF4YXM8c%2FNv7hlipzLZf%2FvA3ER0h8PauDGw%2FaEEUEVJMAu2bpZsh1Zj47OeHKJyibX"}]}
+Cf-Ray: 9f0242bf6f5f406d-SIN
+Alt-Svc: h3=":443"; ma=86400

@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:15 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/list-with-us/
+Set-Cookie: PHPSESSID=sc9b86jr1cuts8kokh2c2coiko; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:15 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=145
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=WZkWI3%2FJsUKzI%2Bhvn8gMKIBZ9UI8Gn9sDThRlRtu2MFqoiMm9qsSV8iys9Kq6ga6LQOmj8HpgECeM5fgNqR31lKs2YT1i2dgbd04GCXV6FHfcyNcLAEI1MnlY6JN1fCQwI6XLj13"}]}
+Cf-Ray: 9f0242218dd1406d-SIN
+Alt-Svc: h3=":443"; ma=86400

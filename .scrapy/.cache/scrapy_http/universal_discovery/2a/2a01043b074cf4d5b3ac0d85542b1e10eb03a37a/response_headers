@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:12 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/curated-stays/weddings/
+Set-Cookie: PHPSESSID=tj176ct0ro17veiqu8nlbkuac5; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:12 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=195
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=f%2Fw%2BKx2uUSI%2FmbKEgiMNxXQjcD8IGVbE3zoYchvtIco5aS9Vla2aLFr2uuUjIK%2FCqgcPYwpb50ujv91emF8tEctbX%2B%2BaObMUO6PzEkYhr2XLcVLKj1Mu7oi5fCzxtah%2Fxi2jhbH2"}]}
+Cf-Ray: 9f02420f8edc85c1-HKG
+Alt-Svc: h3=":443"; ma=86400

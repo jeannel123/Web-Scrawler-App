@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:17 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/noosa/
+Set-Cookie: PHPSESSID=ebmooepqujilfd7futqn4hafcp; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:17 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=191
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OitOYS5F85sGIkFo3HRZjzk80OFn8WrULTiH3HJR52MWj4ltgYt52aPcru7kX1uiGtyLEV1tbm9Ho27lPiSwzJDZpOh5NDw6qJvROQxs%2FhSPL%2BTZM%2BmwQre60hlhHjZ3q%2BU8%2BBS4"}]}
+Cf-Ray: 9f02422cdecb0717-HKG
+Alt-Svc: h3=":443"; ma=86400

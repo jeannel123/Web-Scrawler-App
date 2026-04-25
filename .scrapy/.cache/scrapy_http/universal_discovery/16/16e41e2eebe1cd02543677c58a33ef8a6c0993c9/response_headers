@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:33:51 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/listings/the-springs-architect-designed-home-with-pool/
+Set-Cookie: PHPSESSID=31nm9elqm7rnbe7ck80vhmr435; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:33:50 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=163
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zMSxB%2FawGOIkdcpmLWg%2FflkgSH4leewNVH7x06bWGgpHU%2FrP5GRklEG%2BRNAJnDWS5%2B1uIJcwwYqUhfVpduy8EY0Hry3YM7R7Vhg9lpby7sjF5LywiWjwbsyho1wLqThbNrgUut6%2B"}]}
+Cf-Ray: 9f024188bc80406d-SIN
+Alt-Svc: h3=":443"; ma=86400

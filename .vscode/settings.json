@@ -1,0 +1,11 @@
+{
+    "python-envs.defaultEnvManager": "ms-python.python:system",
+    "python.defaultInterpreterPath": "${workspaceFolder}\\.venv\\Scripts\\python.exe",
+    "terminal.integrated.env.windows": {
+        "PIP_NO_INDEX": null,
+        "HTTP_PROXY": null,
+        "HTTPS_PROXY": null,
+        "ALL_PROXY": null,
+        "Path": "${workspaceFolder}\\.venv\\Scripts;${env:Path};C:\\Users\\jeann\\AppData\\Local\\Programs\\Python\\Python311;C:\\Users\\jeann\\AppData\\Local\\Programs\\Python\\Python311\\Scripts"
+    }
+}

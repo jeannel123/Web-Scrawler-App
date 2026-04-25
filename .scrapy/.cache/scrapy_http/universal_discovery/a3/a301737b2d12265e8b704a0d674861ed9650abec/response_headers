@@ -1,0 +1,19 @@
+Date: Wed, 22 Apr 2026 05:34:15 GMT
+Content-Type: text/html; charset=UTF-8
+Server: cloudflare
+Location: https://www.alloggio.com.au/destinations/taranaki/
+Set-Cookie: PHPSESSID=179b3dc92ekq3g6gsl9h3prvub; path=/
+Pragma: no-cache
+Expires: Wed, 22 Apr 2026 06:34:15 GMT
+Cache-Control: max-age=3600
+X-Redirect-By: WordPress
+X-Frame-Options: SAMEORIGIN
+X-Xss-Protection: 1; mode=block
+X-Content-Type-Options: nosniff
+Cf-Cache-Status: DYNAMIC
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=189
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=jY4hEq7MtPtcmOR0TeubpbYY5GY4TO4zMeSjcM%2FwNkt6V1SiVOvKxhRTsaoiuMaeVtqHCYnByoMjicFo09jemDYe5Vwk%2BiV91m1DhUZaHEeaxH9ShW5bqWFky8t1%2BE2WjADlGtR4"}]}
+Cf-Ray: 9f024223f85385c1-HKG
+Alt-Svc: h3=":443"; ma=86400
